@@ -1,0 +1,2490 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nhắc Lịch Làm Việc</title>
+  <meta name="theme-color" content="#0f766e" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Nhắc Lịch" />
+  <link id="appleTouchIcon" rel="apple-touch-icon" href="" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <style>
+    :root {
+      --primary: #0f766e;
+      --primary-light: #14b8a6;
+      --primary-hover: #115e59;
+      --primary-soft: #f0fdfa;
+      --primary-border: #99f6e4;
+      --accent: #dc2626;
+      --accent-soft: #fef2f2;
+      --success: #15803d;
+      --success-soft: #ecfdf5;
+      --warning: #b45309;
+      --warning-soft: #fffbeb;
+      --bg: #f3f7f6;
+      --surface: #ffffff;
+      --text: #132a2c;
+      --muted: #5a7174;
+      --border: #e1ecea;
+      --border-strong: #c7dad7;
+      --dark: #102628;
+      --radius: 13px;
+      --shadow: 0 2px 10px rgba(15, 58, 56, 0.05);
+      --shadow-lg: 0 18px 40px rgba(16, 38, 40, 0.22);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(circle at 8% 0%, rgba(20, 184, 166, 0.08), transparent 36%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding-bottom: 64px;
+      min-height: 100vh;
+    }
+    button, input, select, textarea { font-family: inherit; font-size: 14px; }
+
+    /* Compact Sticky Header */
+    .header {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      position: sticky; top: 0; z-index: 40;
+    }
+    .header::before {
+      content: ""; display: block; height: 3px;
+      background: linear-gradient(90deg, #0f766e 0%, #14b8a6 62%, #f59e0b 85%, #e05243 100%);
+    }
+    .header-inner {
+      max-width: 1020px; margin: 0 auto; padding: 10px 16px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand-logo {
+      width: 38px; height: 38px; border-radius: 10px; overflow: hidden;
+      border: 1.5px solid var(--primary-border); flex-shrink: 0; background: var(--primary-soft);
+    }
+    .brand-logo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .brand h1 { margin: 0; font-size: 17.5px; font-weight: 800; color: #0f4c4c; letter-spacing: -0.02em; }
+    .net-dot {
+      display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+      background: #16a34a; margin-left: 5px; vertical-align: middle;
+    }
+    .net-dot.offline { background: #f59e0b; }
+
+    .header-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+      padding: 7px 12px; border-radius: 9px; border: 1px solid var(--border-strong);
+      background: var(--surface); color: var(--text); font-size: 13px; font-weight: 600;
+      cursor: pointer; white-space: nowrap; transition: background 0.14s, border-color 0.14s, transform 0.08s;
+    }
+    .btn:hover:not(:disabled) { background: #f4faf9; border-color: #99cfca; }
+    .btn:active:not(:disabled) { transform: scale(0.98); }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+    .btn-primary:hover:not(:disabled) { background: var(--primary-hover); }
+    .btn-success { background: var(--success); border-color: var(--success); color: #fff; }
+    .btn-success:hover:not(:disabled) { background: #166534; }
+    .btn-soft { background: var(--primary-soft); border-color: var(--primary-border); color: var(--primary); }
+    .btn-soft:hover:not(:disabled) { background: #ccfbf1; }
+    .btn-warn { background: var(--warning-soft); border-color: #fde68a; color: var(--warning); }
+    .btn-warn:hover:not(:disabled) { background: #fef3c7; }
+    .btn-danger-soft { background: var(--accent-soft); border-color: #fecaca; color: var(--accent); }
+    .btn-danger-soft:hover:not(:disabled) { background: #fee2e2; }
+    .btn-sm { padding: 5px 9px; font-size: 12.2px; border-radius: 8px; }
+
+    /* Excel Dropdown */
+    .menu-wrap { position: relative; }
+    .menu-drop {
+      display: none; position: absolute; right: 0; top: calc(100% + 6px); min-width: 215px;
+      background: #fff; border: 1px solid var(--border-strong); border-radius: 11px;
+      box-shadow: var(--shadow-lg); padding: 6px; z-index: 60; flex-direction: column; gap: 3px;
+    }
+    .menu-drop.open { display: flex; }
+    .menu-item {
+      width: 100%; border: none; background: transparent; text-align: left;
+      padding: 8px 10px; border-radius: 8px; font-size: 13px; font-weight: 600; color: var(--text);
+      cursor: pointer; display: flex; align-items: center; gap: 7px;
+    }
+    .menu-item:hover { background: var(--primary-soft); color: var(--primary); }
+
+    /* Main Container */
+    .container {
+      max-width: 1020px; margin: 0 auto; padding: 16px;
+      display: flex; flex-direction: column; gap: 14px;
+    }
+
+    /* Unified KPI + Filter + Progress Strip */
+    .summary-strip {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 12px 16px; box-shadow: var(--shadow);
+      display: flex; flex-direction: column; gap: 9px;
+    }
+    .summary-top {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px;
+    }
+    .kpi-pills { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
+    .kpi-pill {
+      border: 1px solid var(--border); background: #f8fbfa; border-radius: 999px;
+      padding: 4px 11px; font-size: 12.8px; font-weight: 700; color: var(--text);
+      cursor: pointer; display: inline-flex; align-items: center; gap: 5px; transition: all 0.14s;
+    }
+    .kpi-pill:hover { border-color: var(--primary-light); }
+    .kpi-pill.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .kpi-pill.kpi-red { color: var(--accent); background: var(--accent-soft); border-color: #fecaca; }
+    .kpi-pill.kpi-red.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .kpi-pill.kpi-amber { color: var(--warning); background: var(--warning-soft); border-color: #fde68a; }
+    .kpi-pill.kpi-amber.active { background: #d97706; color: #fff; border-color: #d97706; }
+    .kpi-pill.kpi-green { color: var(--success); background: var(--success-soft); border-color: #bbf7d0; }
+    .kpi-pill.kpi-green.active { background: var(--success); color: #fff; border-color: var(--success); }
+
+    .prog-row { display: flex; align-items: center; gap: 10px; }
+    .prog-track { flex: 1; height: 7px; background: #e6f0ee; border-radius: 999px; overflow: hidden; }
+    .prog-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #0f766e, #16a34a); transition: width 0.3s ease; }
+    .prog-meta { font-size: 12px; font-weight: 700; color: var(--muted); white-space: nowrap; }
+
+    /* Task List Card */
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      box-shadow: var(--shadow); padding: 14px 16px;
+    }
+    .list-toolbar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 8px; margin-bottom: 12px;
+    }
+    .search-input {
+      flex: 1; min-width: 200px; max-width: 380px;
+      padding: 8px 12px; border: 1px solid var(--border-strong); border-radius: 9px;
+      background: #fcfefe; color: var(--text); outline: none;
+    }
+    .search-input:focus { border-color: var(--primary-light); background: #fff; box-shadow: 0 0 0 3px rgba(20,184,166,0.14); }
+
+    .task-list { display: flex; flex-direction: column; gap: 9px; }
+    .task-item {
+      border: 1px solid var(--border); border-left: 4px solid var(--primary-light);
+      border-radius: 11px; padding: 12px 14px; background: #fff;
+      display: flex; align-items: flex-start; gap: 11px; transition: border-color 0.14s, box-shadow 0.14s;
+    }
+    .task-item:hover { border-color: #b5dbd5; box-shadow: var(--shadow); }
+    .task-item.is-overdue { border-left-color: var(--accent); background: #fffbfa; }
+    .task-item.is-today { border-left-color: #f59e0b; background: #fffdf7; }
+    .task-item.is-done { border-left-color: var(--success); background: #f8fbfa; opacity: 0.78; }
+
+    .task-check { width: 19px; height: 19px; margin-top: 2px; accent-color: var(--primary); cursor: pointer; flex-shrink: 0; }
+    .task-body { flex: 1; min-width: 0; }
+    .task-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+    .task-title { font-size: 14.8px; font-weight: 700; color: var(--text); word-break: break-word; }
+    .task-item.is-done .task-title { text-decoration: line-through; color: var(--muted); }
+
+    .badge {
+      display: inline-flex; align-items: center; gap: 3px;
+      padding: 2px 8px; border-radius: 999px; font-size: 11.2px; font-weight: 700;
+    }
+    .b-overdue { background: var(--accent-soft); color: var(--accent); border: 1px solid #fecaca; }
+    .b-today { background: var(--warning-soft); color: var(--warning); border: 1px solid #fde68a; }
+    .b-upcoming { background: var(--primary-soft); color: var(--primary); border: 1px solid var(--primary-border); }
+    .b-done { background: var(--success-soft); color: var(--success); border: 1px solid #bbf7d0; }
+    .b-rep { background: #f3e8ff; color: #7e22ce; border: 1px solid #e9d5ff; }
+    .b-synced { background: #ecfdf5; color: #047857; }
+    .b-pending { background: #f1f5f4; color: #5a7174; }
+
+    .task-meta {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px;
+      margin-top: 5px; font-size: 12.6px; color: var(--muted);
+    }
+    .deadline-txt { font-weight: 700; color: #b45309; }
+    .email-chips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+    .email-chip {
+      font-size: 11.8px; font-weight: 600; color: var(--primary);
+      background: var(--primary-soft); border: 1px solid #ccfbf1;
+      padding: 1px 8px; border-radius: 6px;
+    }
+    .task-note {
+      margin-top: 6px; font-size: 12.6px; color: #425a5d;
+      background: #f4f9f8; padding: 5px 9px; border-radius: 7px;
+    }
+    .done-stamp { margin-top: 5px; font-size: 11.8px; font-weight: 600; color: var(--success); }
+    .task-actions { display: flex; flex-wrap: wrap; gap: 5px; flex-shrink: 0; }
+    .empty-state {
+      text-align: center; padding: 36px 16px; color: var(--muted); font-size: 14px;
+      background: #f8fbfa; border: 1.5px dashed var(--border-strong); border-radius: 11px;
+    }
+
+    /* Form Controls */
+    .input {
+      width: 100%; padding: 8.5px 11px; border: 1px solid var(--border-strong);
+      border-radius: 9px; background: #fcfefe; color: var(--text); outline: none;
+    }
+    .input:focus { background: #fff; border-color: var(--primary-light); box-shadow: 0 0 0 3px rgba(20,184,166,0.14); }
+    .form-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 11px; }
+    .col-12 { grid-column: span 12; }
+    .col-6 { grid-column: span 6; }
+    .col-3 { grid-column: span 3; }
+    .field { display: flex; flex-direction: column; gap: 4px; }
+    .field label { font-size: 12.3px; font-weight: 700; color: #2b4749; }
+
+    /* Modals */
+    .modal-backdrop {
+      display: none; position: fixed; inset: 0; background: rgba(16, 38, 40, 0.54);
+      backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px);
+      z-index: 100; padding: 14px; overflow-y: auto; align-items: flex-start; justify-content: center;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: #fff; border: 1px solid var(--border); border-radius: 15px;
+      width: 100%; max-width: 640px; margin: 20px auto; padding: 18px 20px;
+      box-shadow: var(--shadow-lg); animation: fadeUp 0.16s ease-out;
+    }
+    .modal-lg { max-width: 720px; }
+    .modal-sm { max-width: 400px; margin-top: 14vh; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: translateY(0); } }
+    .modal-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding-bottom: 10px; border-bottom: 1px solid var(--border); margin-bottom: 14px;
+    }
+    .modal-head h2 { margin: 0; font-size: 16.5px; font-weight: 800; color: #0f4c4c; }
+    .modal-foot {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+      margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border);
+    }
+
+    .info-box {
+      background: var(--primary-soft); border: 1px solid var(--primary-border);
+      border-radius: 10px; padding: 11px 13px; font-size: 12.8px; color: #115e59; margin-bottom: 12px;
+    }
+    .code-box {
+      background: var(--dark); color: #99f6e4; border-radius: 10px; padding: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11.8px; line-height: 1.48; overflow-x: auto; max-height: 240px; margin: 8px 0 0;
+    }
+
+    /* Toasts & Floating Alarms */
+    .toast-stack {
+      position: fixed; top: 68px; right: 16px; z-index: 200;
+      display: flex; flex-direction: column; gap: 7px; max-width: 350px; pointer-events: none;
+    }
+    .toast {
+      background: var(--dark); color: #f0fdfa; padding: 10px 14px; border-radius: 10px;
+      border-left: 4px solid var(--primary-light); font-size: 13px; font-weight: 600;
+      box-shadow: var(--shadow-lg); pointer-events: auto;
+    }
+    .toast.err { border-left-color: #fb7185; background: #7f1d1d; color: #fff; }
+
+    .alarm-stack {
+      position: fixed; bottom: 16px; right: 16px; z-index: 210;
+      display: flex; flex-direction: column; gap: 9px; width: calc(100vw - 32px); max-width: 365px;
+    }
+    .alarm-card {
+      background: var(--dark); color: #fff; border: 2px solid #f59e0b;
+      border-radius: 12px; padding: 14px; box-shadow: var(--shadow-lg); animation: fadeUp 0.18s ease-out;
+    }
+    .alarm-card.is-overdue { background: #3b0d11; border-color: #fb7185; }
+    .alarm-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+
+    @media (max-width: 720px) {
+      .col-6, .col-3 { grid-column: span 12; }
+      .task-item { flex-direction: column; }
+      .task-actions { width: 100%; justify-content: flex-end; }
+      .search-input { max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER TỐI GIẢN -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-logo"><img id="brandLogoImg" src="" alt="Logo Nhắc Lịch Làm Việc" /></div>
+        <h1>Nhắc Lịch Làm Việc <span class="net-dot" id="netDot" title="Trực tuyến"></span></h1>
+      </div>
+
+      <div class="header-actions">
+        <button class="btn btn-success" id="btnTopSend" style="display:none;" onclick="syncNewTasksToCloud()">🚀 Gửi Mail/Cal (0)</button>
+        <button class="btn btn-primary" onclick="openTaskModal()" title="Phím tắt: N">＋ Thêm việc</button>
+
+        <div class="menu-wrap">
+          <button class="btn" id="btnExcelMenu" onclick="toggleExcelMenu(event)">📊 Excel ▾</button>
+          <div class="menu-drop" id="excelMenuDrop">
+            <button class="menu-item" onclick="closeExcelMenu(); downloadExcelTemplate()">⬇️ Tải file mẫu (.XLSX)</button>
+            <label class="menu-item" style="margin:0;">
+              ⬆️ Nhập từ Excel / CSV
+              <input type="file" id="scheduleUploadInput" accept=".xlsx,.csv,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" style="display:none;" onchange="closeExcelMenu(); handleScheduleUpload(event)" />
+            </label>
+            <button class="menu-item" onclick="closeExcelMenu(); exportTasksToExcel()">📤 Xuất báo cáo tiến độ (.XLSX)</button>
+          </div>
+        </div>
+
+        <button class="btn" id="btnNotify" onclick="requestNotificationPermission()" title="Bật thông báo trình duyệt">🔔</button>
+        <button class="btn btn-soft" id="btnCloudStatus" onclick="openCloudModal()" title="Cài đặt Google Sheets, PIN, Mail & Calendar">⚙️ Kết nối</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- DẢI THỐNG KÊ + LỌC NHANH + TIẾN ĐỘ -->
+    <section class="summary-strip">
+      <div class="summary-top">
+        <div class="kpi-pills">
+          <button class="kpi-pill active" data-tab="all" onclick="setFilterTab('all')">Tất cả <strong id="statTotal">0</strong></button>
+          <button class="kpi-pill" data-tab="active" onclick="setFilterTab('active')">Đang làm <strong id="statActive">0</strong></button>
+          <button class="kpi-pill kpi-amber" data-tab="today" onclick="setFilterTab('today')">📌 Hôm nay <strong id="statToday">0</strong></button>
+          <button class="kpi-pill kpi-red" data-tab="overdue" onclick="setFilterTab('overdue')">⚠️ Quá hạn <strong id="statOverdue">0</strong></button>
+          <button class="kpi-pill kpi-green" data-tab="done" onclick="setFilterTab('done')">✅ Xong <strong id="statDone">0</strong></button>
+        </div>
+        <div style="display:flex; align-items:center; gap:6px;">
+          <button class="btn btn-sm" onclick="triggerTestReminder()" title="Thử chuông & thẻ nhắc có nút Hoãn 10p">🔔 Thử</button>
+          <button class="btn btn-sm btn-soft" id="btnPullCloud" onclick="syncTwoWayWithCloud(true)" title="Đồng bộ 2 chiều (đẩy việc mới lên & tải cập nhật về)">🔄 Đồng bộ</button>
+        </div>
+      </div>
+      <div class="prog-row">
+        <div class="prog-track"><div class="prog-fill" id="progressFill"></div></div>
+        <span class="prog-meta" id="progressMeta">0% (0/0)</span>
+      </div>
+    </section>
+
+    <!-- DANH SÁCH CÔNG VIỆC -->
+    <section class="card">
+      <div class="list-toolbar">
+        <input type="search" id="searchInput" class="search-input" placeholder="🔍 Tìm tên việc, người phụ trách, email... (Phím N thêm nhanh)" oninput="renderTasks()" />
+        <span id="syncStateHint" style="font-size:12px; color:var(--muted); font-weight:600;"></span>
+      </div>
+      <div class="task-list" id="taskList"></div>
+    </section>
+  </main>
+
+  <!-- MODAL 1: THÊM / SỬA CÔNG VIỆC -->
+  <div class="modal-backdrop" id="taskModal" onclick="if(event.target===this) closeTaskModal()">
+    <div class="modal">
+      <div class="modal-head">
+        <h2 id="taskModalTitle">➕ Thêm công việc mới</h2>
+        <button class="btn btn-sm" onclick="closeTaskModal()">✕</button>
+      </div>
+
+      <form id="taskForm" onsubmit="handleSaveTask(event)">
+        <input type="hidden" id="taskId" />
+        <div class="form-grid">
+          <div class="field col-12">
+            <label for="fTitle">Tên công việc *</label>
+            <input type="text" id="fTitle" class="input" required placeholder="VD: Nộp báo cáo tuần, Họp giao ban..." />
+          </div>
+
+          <div class="field col-6">
+            <label for="fAssignee">Người phụ trách</label>
+            <input type="text" id="fAssignee" class="input" placeholder="VD: Nguyễn Văn A" />
+          </div>
+
+          <div class="field col-6">
+            <label for="fEmails">Email nhận nhắc (nhiều email cách nhau , hoặc ;)</label>
+            <input type="text" id="fEmails" class="input" placeholder="a@gmail.com; b@congty.com" />
+          </div>
+
+          <div class="field col-3">
+            <label for="fDate">Ngày hạn *</label>
+            <input type="date" id="fDate" class="input" required />
+          </div>
+
+          <div class="field col-3">
+            <label for="fTime">Giờ chốt *</label>
+            <input type="time" id="fTime" class="input" value="17:00" />
+          </div>
+
+          <div class="field col-3">
+            <label for="fRemind">Nhắc trước</label>
+            <select id="fRemind" class="input">
+              <option value="15">15 phút</option>
+              <option value="60" selected>1 giờ</option>
+              <option value="1440">1 ngày</option>
+            </select>
+          </div>
+
+          <div class="field col-3">
+            <label for="fRepeat">Lặp lại</label>
+            <select id="fRepeat" class="input">
+              <option value="none">Không lặp</option>
+              <option value="weekly">Hằng tuần</option>
+              <option value="monthly">Hằng tháng</option>
+            </select>
+          </div>
+
+          <div class="field col-12">
+            <label for="fNote">Ghi chú / Link họp (không bắt buộc)</label>
+            <input type="text" id="fNote" class="input" placeholder="Link Google Meet, phòng họp hoặc tài liệu đính kèm..." />
+          </div>
+        </div>
+
+        <div class="modal-foot">
+          <label style="display:inline-flex; align-items:center; gap:6px; font-size:12.8px; font-weight:700; color:var(--primary); cursor:pointer;">
+            <input type="checkbox" id="fAutoSend" checked style="width:16px; height:16px; accent-color:var(--primary);" />
+            🚀 Gửi Mail &amp; Calendar ngay khi lưu
+          </label>
+          <div style="display:flex; gap:8px;">
+            <button type="button" class="btn" onclick="closeTaskModal()">Hủy</button>
+            <button type="submit" class="btn btn-primary" id="btnSubmitTask">💾 Lưu</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL 2: KẾT NỐI GOOGLE SHEETS, PIN, MAIL & CALENDAR -->
+  <div class="modal-backdrop" id="cloudModal" onclick="if(event.target===this) closeCloudModal()">
+    <div class="modal modal-lg">
+      <div class="modal-head">
+        <h2>⚙️ Kết nối Google Sheets, PIN &amp; Mail/Calendar (v8)</h2>
+        <button class="btn btn-sm" onclick="closeCloudModal()">✕</button>
+      </div>
+
+      <div class="form-grid" style="margin-bottom:12px;">
+        <div class="field col-12">
+          <label for="gasUrlInput">Google Apps Script Web App URL</label>
+          <input type="url" id="gasUrlInput" class="input" placeholder="https://script.google.com/macros/s/.../exec" />
+        </div>
+        <div class="field col-6">
+          <label for="gasPinInput">🔐 Mã PIN bảo mật (khớp Code.gs • bỏ trống nếu không đặt)</label>
+          <input type="password" id="gasPinInput" class="input" placeholder="VD: 246810" autocomplete="off" />
+        </div>
+        <div class="field col-6" style="justify-content:flex-end;">
+          <button class="btn btn-primary" onclick="saveCloudConfig()">💾 Lưu &amp; Đồng bộ ngay</button>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
+          <strong>Trạng thái Cloud v8 (Sheets + LockService + Offline PWA):</strong>
+          <span id="quotaBadge" style="font-size:12px; font-weight:800; color:#0f766e;"></span>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:7px; margin-top:10px;">
+          <button class="btn btn-sm btn-success" id="btnSyncCloudModal" onclick="syncNewTasksToCloud()">🚀 Gửi Mail/Cal (việc chưa gửi)</button>
+          <button class="btn btn-sm btn-soft" onclick="syncTwoWayWithCloud(true)">🔄 Đồng bộ 2 chiều (Sheets)</button>
+          <button class="btn btn-sm btn-warn" id="btnSendOverdue" onclick="sendOverdueRemindersNow()">⚠️ Nhắc quá hạn ngay</button>
+          <a class="btn btn-sm" id="btnOpenSheet" href="#" target="_blank" rel="noopener" style="display:none; text-decoration:none;">📗 Mở bảng Sheets ↗</a>
+        </div>
+      </div>
+
+      <details>
+        <summary style="font-size:13.2px; font-weight:800; color:#0f4c4c; cursor:pointer;">
+          📋 Xem &amp; Copy mã Google Apps Script v8 (có PIN bảo mật &amp; LockService)
+        </summary>
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-top:8px; flex-wrap:wrap; gap:6px;">
+          <span style="font-size:12.2px; color:var(--muted);">Sửa <code>MA_PIN_BAO_MAT</code> → Lưu → Chạy <code>caiDatNhacTuDongMoiNgay</code> → Triển khai Web App (Anyone).</span>
+          <button class="btn btn-sm btn-soft" onclick="copyAppsScriptCode()">📋 Copy mã v8</button>
+        </div>
+        <pre class="code-box" id="appsScriptCode">// ============================================================================
+// GOOGLE APPS SCRIPT v8 – NHẮC LỊCH LÀM VIỆC (GOOGLE SHEETS • BẢO MẬT PIN • LOCKSERVICE)
+//
+// Cài đặt 1 lần (2 phút):
+// 1. Đặt mã PIN bí mật của riêng bạn ở dòng MA_PIN_BAO_MAT bên dưới (VD: "246810").
+// 2. Lưu (Ctrl+S) -&gt; chọn hàm caiDatNhacTuDongMoiNgay() -&gt; bấm Chạy (Run) &amp; cấp quyền.
+// 3. Bấm Triển khai (Deploy) -&gt; Tùy chọn triển khai mới -&gt; Ứng dụng web (Web app):
+//    - Thực thi với tư cách: Tôi (Me)
+//    - Người có quyền truy cập: Bất kỳ ai (Anyone)
+//    -&gt; Copy link .../exec dán vào App (hoặc Công cụ đóng gói v8).
+// ============================================================================
+const MA_PIN_BAO_MAT = ""; // &lt;-- Đặt mã PIN bí mật (VD: "246810"). Để trống "" nếu không khóa PIN.
+const TEN_FILE_SHEETS = "CSDL_Nhac_Lich_Lam_Viec";
+const TEN_SHEET = "CongViec";
+const TEN_LICH_PHU = "Lich_Phan_Cong";
+const PROP_SHEET_ID = "NHAC_LICH_SPREADSHEET_ID";
+
+const COLS = [
+  "id", "title", "assignee", "emails", "dueDate", "dueTime",
+  "remindMinutes", "repeat", "note", "done", "synced",
+  "completedAt", "completedBy", "eventId", "token",
+  "lastPreNotified", "lastDueNotified", "lastOverdueNotified",
+  "updatedAt", "deleted"
+];
+
+function verifyPin_(pin) {
+  var expected = String(MA_PIN_BAO_MAT || "").trim();
+  if (!expected) return true;
+  return String(pin || "").trim() === expected;
+}
+
+// ----------------------------------------------------------------------------
+// 1. CSDL GOOGLE SHEETS
+// ----------------------------------------------------------------------------
+function getOrCreateTaskSheet_() {
+  var ss = null;
+  try { ss = SpreadsheetApp.getActiveSpreadsheet(); } catch (e) {}
+
+  if (!ss) {
+    var props = PropertiesService.getScriptProperties();
+    var savedId = props.getProperty(PROP_SHEET_ID);
+    if (savedId) {
+      try { ss = SpreadsheetApp.openById(savedId); } catch (e) { ss = null; }
+    }
+    if (!ss) {
+      var files = DriveApp.getFilesByName(TEN_FILE_SHEETS);
+      if (files.hasNext()) ss = SpreadsheetApp.open(files.next());
+      else ss = SpreadsheetApp.create(TEN_FILE_SHEETS);
+      props.setProperty(PROP_SHEET_ID, ss.getId());
+    }
+  }
+
+  var sheet = ss.getSheetByName(TEN_SHEET);
+  if (!sheet) {
+    sheet = ss.getSheets()[0];
+    sheet.setName(TEN_SHEET);
+  }
+  if (sheet.getLastRow() === 0) {
+    sheet.appendRow(COLS);
+    sheet.setFrozenRows(1);
+    sheet.getRange(1, 1, 1, COLS.length).setFontWeight("bold").setBackground("#0f766e").setFontColor("#ffffff");
+  }
+  return { ss: ss, sheet: sheet };
+}
+
+function readAllTasks_() {
+  var ctx = getOrCreateTaskSheet_();
+  var sheet = ctx.sheet;
+  var lastRow = sheet.getLastRow();
+  if (lastRow &lt; 2) return { ctx: ctx, list: [], map: {} };
+
+  var values = sheet.getRange(2, 1, lastRow - 1, COLS.length).getValues();
+  var list = [];
+  var map = {};
+  for (var i = 0; i &lt; values.length; i++) {
+    var row = values[i];
+    if (!row[0]) continue;
+    var obj = {};
+    for (var c = 0; c &lt; COLS.length; c++) {
+      var key = COLS[c];
+      var val = row[c];
+      if (key === "done" || key === "synced" || key === "deleted") {
+        obj[key] = (val === true || String(val).toUpperCase() === "TRUE");
+      } else if (key === "remindMinutes") {
+        obj[key] = parseInt(val, 10) || 60;
+      } else if (val instanceof Date) {
+        if (key === "dueDate") obj[key] = Utilities.formatDate(val, "Asia/Ho_Chi_Minh", "yyyy-MM-dd");
+        else if (key === "dueTime") obj[key] = Utilities.formatDate(val, "Asia/Ho_Chi_Minh", "HH:mm");
+        else obj[key] = val.toISOString();
+      } else {
+        obj[key] = String(val === null || val === undefined ? "" : val);
+      }
+    }
+    if (!obj.dueTime) obj.dueTime = "17:00";
+    if (!obj.repeat) obj.repeat = "none";
+    obj._row = i + 2;
+    list.push(obj);
+    map[obj.id] = obj;
+  }
+  return { ctx: ctx, list: list, map: map };
+}
+
+function writeTaskRow_(sheet, task) {
+  var rowVals = COLS.map(function(k) {
+    var v = task[k];
+    if (k === "done" || k === "synced" || k === "deleted") return !!v;
+    if (k === "remindMinutes") return parseInt(v, 10) || 60;
+    if (k === "dueDate" || k === "dueTime") return "'" + String(v || "");
+    return v === undefined || v === null ? "" : String(v);
+  });
+  if (task._row &amp;&amp; task._row &gt;= 2) {
+    sheet.getRange(task._row, 1, 1, COLS.length).setValues([rowVals]);
+  } else {
+    sheet.appendRow(rowVals);
+    task._row = sheet.getLastRow();
+  }
+}
+
+function sanitizeForClient_(t) {
+  return {
+    id: t.id,
+    title: t.title,
+    assignee: t.assignee,
+    emails: t.emails,
+    dueDate: t.dueDate,
+    dueTime: t.dueTime || "17:00",
+    remindMinutes: parseInt(t.remindMinutes, 10) || 60,
+    repeat: t.repeat || "none",
+    note: t.note || "",
+    done: !!t.done,
+    synced: !!t.synced,
+    completedAt: t.completedAt || "",
+    completedBy: t.completedBy || "",
+    updatedAt: t.updatedAt || "",
+    deleted: !!t.deleted
+  };
+}
+
+function getQuotaSafe_() {
+  try { return MailApp.getRemainingDailyQuota(); } catch (e) { return -1; }
+}
+
+// ----------------------------------------------------------------------------
+// 2. HTTP GET: TẢI DỮ LIỆU (KIỂM TRA PIN) &amp; TRANG XÁC NHẬN EMAIL CHỐNG BOT
+// ----------------------------------------------------------------------------
+function doGet(e) {
+  try {
+    var p = (e &amp;&amp; e.parameter) ? e.parameter : {};
+    var action = p.action || "list";
+    var cb = p.callback || "";
+
+    // Link xác nhận trong Email dùng token riêng từng việc (người nhận không cần PIN)
+    if (action === "confirm_view" || action === "reopen_view") {
+      return renderEmailConfirmPage_(p, action === "confirm_view");
+    }
+
+    if (!verifyPin_(p.pin)) {
+      return jsonResponse_({
+        status: "unauthorized",
+        pinRequired: true,
+        message: "Yêu cầu nhập đúng mã PIN bảo mật!"
+      }, cb);
+    }
+
+    var db = readAllTasks_();
+    return jsonResponse_({
+      status: "ok",
+      pinEnabled: Boolean(String(MA_PIN_BAO_MAT || "").trim()),
+      sheetUrl: db.ctx.ss.getUrl(),
+      tasks: db.list.map(sanitizeForClient_),
+      remainingQuota: getQuotaSafe_(),
+      serverTime: formatNowVN_()
+    }, cb);
+  } catch (err) {
+    return jsonResponse_({ status: "error", message: String(err) }, "");
+  }
+}
+
+// ----------------------------------------------------------------------------
+// 3. HTTP POST: CÓ LOCKSERVICE CHỐNG GHI ĐÈ &amp; ĐỒNG BỘ 2 CHIỀU TOÀN DIỆN
+// ----------------------------------------------------------------------------
+function doPost(e) {
+  var lock = LockService.getScriptLock();
+  try {
+    // A. Xác nhận từ trang HTML trong Email (dùng token riêng)
+    if (e &amp;&amp; e.parameter &amp;&amp; (e.parameter.action === "complete_from_email" || e.parameter.action === "reopen_from_email")) {
+      lock.waitLock(15000);
+      return handleEmailConfirmPost_(e.parameter, e.parameter.action === "complete_from_email");
+    }
+
+    var data = JSON.parse((e &amp;&amp; e.postData &amp;&amp; e.postData.contents) ? e.postData.contents : "{}");
+    if (!verifyPin_(data.pin)) {
+      return jsonResponse_({
+        status: "unauthorized",
+        pinRequired: true,
+        message: "Sai hoặc thiếu mã PIN bảo mật!"
+      }, "");
+    }
+
+    lock.waitLock(15000);
+    var action = data.action || "sync_two_way";
+    var db = readAllTasks_();
+    var sheet = db.ctx.sheet;
+    var map = db.map;
+    var nowIso = new Date().toISOString();
+
+    // B. ĐỒNG BỘ 2 CHIỀU TOÀN DIỆN (đẩy cả việc không có email &amp; việc nhập từ Excel lên Sheets)
+    if (action === "sync_two_way") {
+      var localTasks = Array.isArray(data.tasks) ? data.tasks : [];
+      var deletedIds = Array.isArray(data.deletedIds) ? data.deletedIds : [];
+      var pushedCount = 0;
+
+      // Áp dụng các mục đã xóa cục bộ (nếu xóa khi offline)
+      deletedIds.forEach(function(delId) {
+        var ex = map[delId];
+        if (ex &amp;&amp; !ex.deleted) {
+          if (ex.eventId) deleteCalEvent_(ex.eventId);
+          ex.eventId = "";
+          ex.deleted = true;
+          ex.updatedAt = nowIso;
+          writeTaskRow_(sheet, ex);
+        }
+      });
+
+      // Hợp nhất dữ liệu từ máy lên Sheets theo mốc updatedAt mới nhất
+      localTasks.forEach(function(lt) {
+        if (!lt || !lt.id) return;
+        var ex = map[lt.id];
+        if (!ex) {
+          var nt = Object.assign({}, lt, {
+            token: makeToken_(),
+            eventId: "",
+            updatedAt: lt.updatedAt || nowIso,
+            deleted: false
+          });
+          writeTaskRow_(sheet, nt);
+          map[nt.id] = nt;
+          db.list.push(nt);
+          pushedCount++;
+        } else if (!ex.deleted) {
+          var lTime = String(lt.updatedAt || "");
+          var rTime = String(ex.updatedAt || "");
+          if (lTime &gt; rTime) {
+            var timeChanged = (ex.dueDate !== lt.dueDate || ex.dueTime !== lt.dueTime || ex.title !== lt.title || ex.note !== lt.note);
+            ex = Object.assign(ex, lt, {
+              token: ex.token || makeToken_(),
+              eventId: ex.eventId || "",
+              synced: ex.synced || !!lt.synced,
+              deleted: false
+            });
+            if (ex.done &amp;&amp; ex.eventId) {
+              deleteCalEvent_(ex.eventId);
+              ex.eventId = "";
+            } else if (!ex.done &amp;&amp; ex.eventId &amp;&amp; timeChanged) {
+              updateExistingCalendarEvent_(ex);
+            }
+            writeTaskRow_(sheet, ex);
+            pushedCount++;
+          }
+        }
+      });
+
+      return jsonResponse_({
+        status: "ok",
+        pushedCount: pushedCount,
+        sheetUrl: db.ctx.ss.getUrl(),
+        tasks: db.list.map(sanitizeForClient_),
+        remainingQuota: getQuotaSafe_(),
+        serverTime: formatNowVN_()
+      }, "");
+    }
+
+    // C. Lưu 1 công việc (+ tùy chọn gửi Mail &amp; Calendar ngay; tự cập nhật Calendar nếu đổi giờ)
+    if (action === "save_task") {
+      var t = data.task;
+      if (!t || !t.id) return jsonResponse_({ status: "error", message: "Thiếu dữ liệu công việc" }, "");
+      var existing = map[t.id] || {};
+      var merged = Object.assign({}, existing, t, {
+        token: existing.token || makeToken_(),
+        eventId: existing.eventId || "",
+        updatedAt: t.updatedAt || nowIso,
+        deleted: false
+      });
+
+      var mailSent = false;
+      var quotaWarning = "";
+      var recEmails = splitEmails_(merged.emails);
+      if (data.sendMailCal &amp;&amp; !merged.done &amp;&amp; recEmails.length &gt; 0) {
+        var remQ = getQuotaSafe_();
+        if (remQ &gt;= 0 &amp;&amp; remQ &lt; recEmails.length) {
+          quotaWarning = "Hết hạn mức gửi Gmail hôm nay (còn " + remQ + " lượt). Đã lưu việc &amp; cập nhật Calendar.";
+          createOrUpdateCalendarEvent_(merged, false);
+        } else {
+          sendTaskMailAndCalendar_(merged);
+          merged.synced = true;
+          mailSent = true;
+        }
+      } else if (!merged.done &amp;&amp; merged.eventId) {
+        // Giữ Calendar khớp giờ mới kể cả khi người dùng không gửi lại mail
+        updateExistingCalendarEvent_(merged);
+      }
+
+      writeTaskRow_(sheet, merged);
+      return jsonResponse_({
+        status: "ok",
+        task: sanitizeForClient_(merged),
+        mailSent: mailSent,
+        warning: quotaWarning,
+        remainingQuota: getQuotaSafe_()
+      }, "");
+    }
+
+    // D. Gửi Mail &amp; Calendar hàng loạt (có kiểm tra hạn mức Gmail trước từng việc)
+    if (action === "sync_tasks") {
+      var incoming = Array.isArray(data.tasks) ? data.tasks : [];
+      var syncedIds = [];
+      var quotaStopped = false;
+
+      for (var i = 0; i &lt; incoming.length; i++) {
+        var item = incoming[i];
+        if (!item || !item.id || item.done || item.deleted) continue;
+        var existing = map[item.id] || {};
+        var merged = Object.assign({}, existing, item, {
+          token: existing.token || makeToken_(),
+          eventId: existing.eventId || "",
+          updatedAt: item.updatedAt || nowIso,
+          deleted: false
+        });
+        var ems = splitEmails_(merged.emails);
+        if (ems.length &gt; 0) {
+          var qNow = getQuotaSafe_();
+          if (qNow &gt;= 0 &amp;&amp; qNow &lt; ems.length) {
+            quotaStopped = true;
+            writeTaskRow_(sheet, merged);
+            map[merged.id] = merged;
+            continue;
+          }
+          sendTaskMailAndCalendar_(merged);
+          merged.synced = true;
+          syncedIds.push(merged.id);
+        }
+        writeTaskRow_(sheet, merged);
+        map[merged.id] = merged;
+      }
+
+      return jsonResponse_({
+        status: "ok",
+        syncedCount: syncedIds.length,
+        syncedIds: syncedIds,
+        quotaStopped: quotaStopped,
+        remainingQuota: getQuotaSafe_()
+      }, "");
+    }
+
+    // E. Cập nhật trạng thái Đã xong / Đang làm (+ tự tạo kỳ lặp tiếp &amp; đặt lịch Calendar)
+    if (action === "update_status") {
+      var target = map[data.id];
+      var nextTask = null;
+      if (target) {
+        target.done = !!data.done;
+        target.completedAt = target.done ? (data.completedAt || formatNowVN_()) : "";
+        target.completedBy = target.done ? (data.completedBy || "Cập nhật trên App") : "";
+        target.updatedAt = data.updatedAt || nowIso;
+        if (target.done &amp;&amp; target.eventId) {
+          deleteCalEvent_(target.eventId);
+          target.eventId = "";
+        }
+        writeTaskRow_(sheet, target);
+
+        if (target.done &amp;&amp; (target.repeat === "weekly" || target.repeat === "monthly")) {
+          nextTask = spawnNextRepeatTask_(sheet, map, target);
+        }
+      }
+      return jsonResponse_({
+        status: "ok",
+        id: data.id,
+        done: !!data.done,
+        nextTask: nextTask ? sanitizeForClient_(nextTask) : null
+      }, "");
+    }
+
+    // F. Xóa mềm (soft-delete) đồng bộ đa thiết bị
+    if (action === "delete_task") {
+      var delT = map[data.id];
+      if (delT) {
+        if (delT.eventId) deleteCalEvent_(delT.eventId);
+        delT.eventId = "";
+        delT.deleted = true;
+        delT.updatedAt = nowIso;
+        writeTaskRow_(sheet, delT);
+      }
+      return jsonResponse_({ status: "ok", deletedId: data.id }, "");
+    }
+
+    // G. Gửi nhắc quá hạn ngay
+    if (action === "send_overdue_now") {
+      var extra = Array.isArray(data.tasks) ? data.tasks : [];
+      extra.forEach(function(item) {
+        if (item &amp;&amp; item.id &amp;&amp; !map[item.id]) {
+          var nt = Object.assign({}, item, { token: makeToken_(), updatedAt: nowIso, deleted: false });
+          writeTaskRow_(sheet, nt);
+          map[nt.id] = nt;
+        }
+      });
+      var sent = sendOverdueBatch_(sheet, map, true);
+      return jsonResponse_({
+        status: "ok",
+        sentCount: sent,
+        remainingQuota: getQuotaSafe_(),
+        message: sent &gt; 0 ? ("Đã gửi email nhắc quá hạn cho " + sent + " công việc.") : "Không có việc quá hạn nào có email."
+      }, "");
+    }
+
+    return jsonResponse_({ status: "ok" }, "");
+  } catch (err) {
+    return jsonResponse_({ status: "error", message: String(err) }, "");
+  } finally {
+    try { lock.releaseLock(); } catch (e) {}
+  }
+}
+
+// ----------------------------------------------------------------------------
+// 4. GOOGLE CALENDAR (CÓ CHUÔNG NHẮC &amp; TỰ CẬP NHẬT KHI SỬA GIỜ) + GỬI MAIL
+// ----------------------------------------------------------------------------
+function createOrUpdateCalendarEvent_(task, sendInvitesFlag) {
+  var emails = splitEmails_(task.emails);
+  var gio = task.dueTime || "17:00";
+  var ngayVN = formatDateVN_(task.dueDate);
+  var hanDate = new Date(task.dueDate + "T" + gio + ":00+07:00");
+  if (isNaN(hanDate.getTime())) return;
+  var startDate = new Date(hanDate.getTime() - 60 * 60 * 1000);
+  var remindMin = parseInt(task.remindMinutes, 10) || 60;
+
+  if (task.eventId) deleteCalEvent_(task.eventId);
+
+  var cal = getOrCreateCalendar_(TEN_LICH_PHU);
+  var gioLabel = "Trước " + gio.replace(":", "h");
+  var desc = "• Công việc: " + task.title
+    + "\n• Người phụ trách: " + (task.assignee || "—")
+    + "\n• Hạn hoàn thành: " + gioLabel + " ngày " + ngayVN
+    + (task.note ? "\n• Ghi chú: " + task.note : "");
+
+  var opts = { description: desc };
+  if (emails.length &gt; 0) {
+    opts.guests = emails.join(",");
+    opts.sendInvites = !!sendInvitesFlag;
+  }
+
+  var ev = cal.createEvent("[NHẮC VIỆC] " + task.title + " (" + gioLabel + ")", startDate, hanDate, opts);
+  ev.removeAllReminders();
+  ev.addPopupReminder(remindMin);
+  task.eventId = ev.getId();
+}
+
+function updateExistingCalendarEvent_(task) {
+  if (!task.eventId) return;
+  try {
+    var cal = getOrCreateCalendar_(TEN_LICH_PHU);
+    var ev = cal.getEventById(task.eventId);
+    if (!ev) return;
+    var gio = task.dueTime || "17:00";
+    var hanDate = new Date(task.dueDate + "T" + gio + ":00+07:00");
+    if (isNaN(hanDate.getTime())) return;
+    var startDate = new Date(hanDate.getTime() - 60 * 60 * 1000);
+    var gioLabel = "Trước " + gio.replace(":", "h");
+    ev.setTitle("[NHẮC VIỆC] " + task.title + " (" + gioLabel + ")");
+    ev.setTime(startDate, hanDate);
+    ev.removeAllReminders();
+    ev.addPopupReminder(parseInt(task.remindMinutes, 10) || 60);
+  } catch (e) {}
+}
+
+function sendTaskMailAndCalendar_(task) {
+  var emails = splitEmails_(task.emails);
+  if (emails.length === 0) return;
+  createOrUpdateCalendarEvent_(task, true);
+  sendNotificationEmail_(emails, task, "GIAO_VIEC", 0);
+}
+
+function spawnNextRepeatTask_(sheet, map, doneTask) {
+  var parts = String(doneTask.dueDate || "").split("-").map(Number);
+  if (parts.length !== 3) return null;
+  var dt = new Date(Date.UTC(parts[0], parts[1] - 1, parts[2]));
+  if (doneTask.repeat === "weekly") dt.setUTCDate(dt.getUTCDate() + 7);
+  else if (doneTask.repeat === "monthly") dt.setUTCMonth(dt.getUTCMonth() + 1);
+  else return null;
+
+  var nextDate = Utilities.formatDate(dt, "UTC", "yyyy-MM-dd");
+  var keys = Object.keys(map);
+  for (var i = 0; i &lt; keys.length; i++) {
+    var ex = map[keys[i]];
+    if (!ex.deleted &amp;&amp; ex.title === doneTask.title &amp;&amp; ex.dueDate === nextDate) return null;
+  }
+
+  var nt = {
+    id: "task_rep_" + Date.now() + "_" + Math.floor(Math.random() * 999),
+    title: doneTask.title,
+    assignee: doneTask.assignee,
+    emails: doneTask.emails,
+    dueDate: nextDate,
+    dueTime: doneTask.dueTime || "17:00",
+    remindMinutes: doneTask.remindMinutes || 60,
+    repeat: doneTask.repeat,
+    note: doneTask.note || "",
+    done: false,
+    synced: false,
+    completedAt: "",
+    completedBy: "",
+    eventId: "",
+    token: makeToken_(),
+    lastPreNotified: "",
+    lastDueNotified: "",
+    lastOverdueNotified: "",
+    updatedAt: new Date().toISOString(),
+    deleted: false
+  };
+
+  // Tự động tạo sẵn sự kiện Calendar (có chuông) cho kỳ lặp tiếp theo mà không làm phiền mail ngay
+  if (splitEmails_(nt.emails).length &gt; 0) {
+    try {
+      createOrUpdateCalendarEvent_(nt, false);
+      nt.synced = true;
+    } catch (e) {}
+  }
+
+  writeTaskRow_(sheet, nt);
+  map[nt.id] = nt;
+  return nt;
+}
+
+// ----------------------------------------------------------------------------
+// 5. NHẮC TỰ ĐỘNG 7H00 SÁNG MỖI NGÀY (CÓ LOCKSERVICE)
+// ----------------------------------------------------------------------------
+function caiDatNhacTuDongMoiNgay() {
+  ScriptApp.getProjectTriggers().forEach(function(t) {
+    if (t.getHandlerFunction() === "kiemTraNhac7hSang") ScriptApp.deleteTrigger(t);
+  });
+  ScriptApp.newTrigger("kiemTraNhac7hSang")
+    .timeBased().everyDays(1).atHour(7).nearMinute(0)
+    .inTimezone("Asia/Ho_Chi_Minh").create();
+}
+
+function kiemTraNhac7hSang() {
+  var lock = LockService.getScriptLock();
+  try {
+    lock.waitLock(15000);
+    var db = readAllTasks_();
+    var sheet = db.ctx.sheet;
+    var today = Utilities.formatDate(new Date(), "Asia/Ho_Chi_Minh", "yyyy-MM-dd");
+
+    db.list.forEach(function(task) {
+      if (!task || task.deleted || task.done || !task.dueDate) return;
+      var emails = splitEmails_(task.emails);
+      if (emails.length === 0) return;
+      if (getQuotaSafe_() &gt;= 0 &amp;&amp; getQuotaSafe_() &lt; emails.length) return;
+
+      var diff = dayDiff_(task.dueDate, today);
+      if (diff === -1 &amp;&amp; task.lastPreNotified !== today) {
+        sendNotificationEmail_(emails, task, "TRUOC_1_NGAY", 0);
+        task.lastPreNotified = today;
+        writeTaskRow_(sheet, task);
+      } else if (diff === 0 &amp;&amp; task.lastDueNotified !== today) {
+        sendNotificationEmail_(emails, task, "DUNG_HAN", 0);
+        task.lastDueNotified = today;
+        writeTaskRow_(sheet, task);
+      } else if (diff &gt; 0 &amp;&amp; task.lastOverdueNotified !== today) {
+        sendNotificationEmail_(emails, task, "QUA_HAN", diff);
+        task.lastOverdueNotified = today;
+        writeTaskRow_(sheet, task);
+      }
+    });
+  } finally {
+    try { lock.releaseLock(); } catch (e) {}
+  }
+}
+
+function sendOverdueBatch_(sheet, map, forceNow) {
+  var today = Utilities.formatDate(new Date(), "Asia/Ho_Chi_Minh", "yyyy-MM-dd");
+  var nowMs = Date.now();
+  var count = 0;
+
+  Object.keys(map).forEach(function(k) {
+    var task = map[k];
+    if (!task || task.deleted || task.done || !task.dueDate) return;
+    var emails = splitEmails_(task.emails);
+    if (emails.length === 0) return;
+    if (getQuotaSafe_() &gt;= 0 &amp;&amp; getQuotaSafe_() &lt; emails.length) return;
+    var han = new Date(task.dueDate + "T" + (task.dueTime || "17:00") + ":00+07:00");
+    if (isNaN(han.getTime()) || nowMs &lt;= han.getTime()) return;
+
+    var daysLate = Math.max(0, dayDiff_(task.dueDate, today));
+    if (forceNow || task.lastOverdueNotified !== today) {
+      sendNotificationEmail_(emails, task, "QUA_HAN", daysLate);
+      task.lastOverdueNotified = today;
+      writeTaskRow_(sheet, task);
+      count++;
+    }
+  });
+  return count;
+}
+
+function sendNotificationEmail_(emails, task, loai, soNgayTre) {
+  var ngayVN = formatDateVN_(task.dueDate);
+  var gio = task.dueTime || "17:00";
+  var gioLabel = "Trước " + gio.replace(":", "h");
+
+  var prefix = "[GIAO VIỆC]";
+  var color = "#0f766e";
+  var banner = "";
+  if (loai === "TRUOC_1_NGAY") {
+    prefix = "[CÒN 1 NGÀY]"; color = "#d97706";
+    banner = '&lt;p style="color:#b45309;font-weight:bold;"&gt;⏳ Công việc còn 1 ngày nữa đến hạn (' + gioLabel + ' ngày ' + ngayVN + ').&lt;/p&gt;';
+  } else if (loai === "DUNG_HAN") {
+    prefix = "[HẠN HÔM NAY]"; color = "#dc2626";
+    banner = '&lt;p style="color:#dc2626;font-weight:bold;"&gt;🚨 Hôm nay là hạn chót! Cần hoàn thành ' + gioLabel + ' (' + ngayVN + ').&lt;/p&gt;';
+  } else if (loai === "QUA_HAN") {
+    var lateTxt = soNgayTre &gt; 0 ? ("QUÁ HẠN " + soNgayTre + " NGÀY") : "ĐÃ QUÁ GIỜ HẠN";
+    prefix = "[⚠️ " + lateTxt + "]"; color = "#c93b2d";
+    banner = '&lt;div style="background:#fef2f2;border:1px solid #fecaca;color:#b91c1c;padding:10px;border-radius:8px;font-weight:bold;margin:10px 0;"&gt;⚠️ Công việc đã ' + lateTxt.toLowerCase() + '. Vui lòng xử lý và bấm xác nhận bên dưới để dừng nhắc.&lt;/div&gt;';
+  }
+
+  var webUrl = ScriptApp.getService().getUrl();
+  var btnHtml = "";
+  if (webUrl) {
+    var link = webUrl + "?action=confirm_view&amp;id=" + encodeURIComponent(task.id)
+      + "&amp;token=" + encodeURIComponent(task.token || "")
+      + "&amp;by=" + encodeURIComponent(task.assignee || emails[0]);
+    btnHtml = '&lt;div style="margin:18px 0 10px;"&gt;&lt;a href="' + link + '" style="display:inline-block;background:#0f766e;color:#fff;text-decoration:none;font-weight:bold;padding:11px 18px;border-radius:9px;font-size:14px;"&gt;✅ Xác nhận đã hoàn thành&lt;/a&gt;&lt;/div&gt;';
+  }
+
+  var html = '&lt;div style="font-family:Arial,sans-serif;max-width:560px;padding:18px;border:1px solid #e1ecea;border-radius:12px;color:#132a2c;"&gt;'
+    + '&lt;h2 style="color:' + color + ';margin:0 0 10px;font-size:18px;"&gt;' + prefix + ' ' + escHtml_(task.title) + '&lt;/h2&gt;'
+    + banner
+    + '&lt;table style="width:100%;border-collapse:collapse;margin:10px 0;font-size:14px;"&gt;'
+    + '&lt;tr&gt;&lt;td style="padding:8px 10px;border:1px solid #e1ecea;background:#f8fbfa;font-weight:bold;width:36%;"&gt;👤 Phụ trách&lt;/td&gt;&lt;td style="padding:8px 10px;border:1px solid #e1ecea;"&gt;' + escHtml_(task.assignee || "—") + '&lt;/td&gt;&lt;/tr&gt;'
+    + '&lt;tr&gt;&lt;td style="padding:8px 10px;border:1px solid #e1ecea;background:#fffbeb;font-weight:bold;color:#b45309;"&gt;⏰ Hạn hoàn thành&lt;/td&gt;&lt;td style="padding:8px 10px;border:1px solid #e1ecea;background:#fffbeb;font-weight:bold;color:#c93b2d;"&gt;' + gioLabel + ' • ' + ngayVN + '&lt;/td&gt;&lt;/tr&gt;'
+    + (task.note ? '&lt;tr&gt;&lt;td style="padding:8px 10px;border:1px solid #e1ecea;background:#f8fbfa;font-weight:bold;"&gt;📝 Ghi chú&lt;/td&gt;&lt;td style="padding:8px 10px;border:1px solid #e1ecea;"&gt;' + escHtml_(task.note) + '&lt;/td&gt;&lt;/tr&gt;' : '')
+    + '&lt;/table&gt;' + btnHtml
+    + '&lt;p style="font-size:12px;color:#64748b;margin-top:12px;"&gt;Email chỉ gửi riêng cho người phụ trách công việc này.&lt;/p&gt;&lt;/div&gt;';
+
+  MailApp.sendEmail({
+    to: emails.join(","),
+    subject: prefix + " " + task.title + " (" + gioLabel + " - " + ngayVN + ")",
+    htmlBody: html
+  });
+}
+
+// ----------------------------------------------------------------------------
+// 6. XÁC NHẬN 2 BƯỚC CHỐNG BOT QUÉT EMAIL
+// ----------------------------------------------------------------------------
+function renderEmailConfirmPage_(params, isComplete) {
+  var db = readAllTasks_();
+  var task = db.map[params.id || ""];
+  if (!task || task.deleted) return htmlPage_("Không tìm thấy công việc", "&lt;p&gt;Công việc này có thể đã bị xóa.&lt;/p&gt;", "#c93b2d");
+  if (task.token &amp;&amp; params.token !== task.token) return htmlPage_("Liên kết không hợp lệ", "&lt;p&gt;Mã xác nhận không khớp.&lt;/p&gt;", "#c93b2d");
+
+  var webUrl = ScriptApp.getService().getUrl();
+  var gioLabel = "Trước " + (task.dueTime || "17:00").replace(":", "h");
+  var act = isComplete ? "complete_from_email" : "reopen_from_email";
+  var btnLabel = isComplete ? "✅ Bấm xác nhận ĐÃ HOÀN THÀNH" : "↩ Xác nhận chuyển lại Đang làm";
+  var color = isComplete ? "#0f766e" : "#d97706";
+
+  var body = '&lt;p&gt;&lt;strong&gt;Công việc:&lt;/strong&gt; ' + escHtml_(task.title) + '&lt;/p&gt;'
+    + '&lt;p&gt;&lt;strong&gt;Phụ trách:&lt;/strong&gt; ' + escHtml_(task.assignee || params.by || "—") + '&lt;/p&gt;'
+    + '&lt;p&gt;&lt;strong&gt;Hạn:&lt;/strong&gt; ' + gioLabel + ' ngày ' + formatDateVN_(task.dueDate) + '&lt;/p&gt;'
+    + '&lt;form method="POST" action="' + webUrl + '" style="margin-top:16px;"&gt;'
+    + '&lt;input type="hidden" name="action" value="' + act + '"&gt;'
+    + '&lt;input type="hidden" name="id" value="' + escHtml_(task.id) + '"&gt;'
+    + '&lt;input type="hidden" name="token" value="' + escHtml_(params.token || "") + '"&gt;'
+    + '&lt;input type="hidden" name="by" value="' + escHtml_(params.by || "") + '"&gt;'
+    + '&lt;button type="submit" style="width:100%;border:none;background:' + color + ';color:#fff;font-size:15px;font-weight:bold;padding:12px 16px;border-radius:10px;cursor:pointer;"&gt;' + btnLabel + '&lt;/button&gt;&lt;/form&gt;';
+  return htmlPage_(isComplete ? "Xác nhận hoàn thành" : "Hoàn tác trạng thái", body, color);
+}
+
+function handleEmailConfirmPost_(params, isComplete) {
+  var db = readAllTasks_();
+  var sheet = db.ctx.sheet;
+  var task = db.map[params.id || ""];
+  if (!task || task.deleted) return htmlPage_("Không tìm thấy công việc", "&lt;p&gt;Công việc này đã bị xóa.&lt;/p&gt;", "#c93b2d");
+  if (task.token &amp;&amp; params.token !== task.token) return htmlPage_("Mã xác nhận không khớp", "&lt;p&gt;Vui lòng mở lại email mới nhất.&lt;/p&gt;", "#c93b2d");
+
+  var nowVN = formatNowVN_();
+  task.done = isComplete;
+  task.completedAt = isComplete ? nowVN : "";
+  task.completedBy = isComplete ? ((params.by || "Người nhận") + " (Email)") : "";
+  task.updatedAt = new Date().toISOString();
+  if (isComplete &amp;&amp; task.eventId) {
+    deleteCalEvent_(task.eventId);
+    task.eventId = "";
+  }
+  writeTaskRow_(sheet, task);
+
+  if (isComplete &amp;&amp; (task.repeat === "weekly" || task.repeat === "monthly")) {
+    spawnNextRepeatTask_(sheet, db.map, task);
+  }
+
+  var webUrl = ScriptApp.getService().getUrl();
+  var undoLink = webUrl + "?action=" + (isComplete ? "reopen_view" : "confirm_view")
+    + "&amp;id=" + encodeURIComponent(task.id)
+    + "&amp;token=" + encodeURIComponent(task.token || "")
+    + "&amp;by=" + encodeURIComponent(params.by || "");
+
+  var body = '&lt;p&gt;&lt;strong&gt;Công việc:&lt;/strong&gt; ' + escHtml_(task.title) + '&lt;/p&gt;'
+    + '&lt;p&gt;&lt;strong&gt;Thời gian:&lt;/strong&gt; ' + nowVN + '&lt;/p&gt;'
+    + '&lt;p style="color:#15803d;"&gt;' + (isComplete ? "Đã ghi nhận hoàn thành vào Google Sheets, gỡ nhắc Calendar và dừng email nhắc tiếp theo." : "Đã chuyển lại sang trạng thái Đang làm.") + '&lt;/p&gt;'
+    + '&lt;p style="margin-top:14px;"&gt;&lt;a href="' + undoLink + '" style="color:#64748b;font-size:13px;"&gt;' + (isComplete ? "↩ Lỡ bấm nhầm? Chuyển lại Đang làm" : "✅ Đánh dấu Hoàn thành lại") + '&lt;/a&gt;&lt;/p&gt;';
+  return htmlPage_(isComplete ? "✅ Đã xác nhận hoàn thành!" : "↩ Đã chuyển lại Đang làm", body, isComplete ? "#0f766e" : "#d97706");
+}
+
+function htmlPage_(title, bodyHtml, color) {
+  var html = '&lt;!DOCTYPE html&gt;&lt;html lang="vi"&gt;&lt;head&gt;&lt;meta charset="UTF-8"&gt;&lt;meta name="viewport" content="width=device-width,initial-scale=1"&gt;&lt;title&gt;' + title + '&lt;/title&gt;&lt;/head&gt;'
+    + '&lt;body style="margin:0;padding:24px;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f3f7f6;color:#132a2c;"&gt;'
+    + '&lt;div style="max-width:460px;margin:36px auto;background:#fff;border:1px solid #e1ecea;border-top:4px solid ' + color + ';border-radius:14px;padding:22px;box-shadow:0 8px 24px rgba(15,58,56,0.08);"&gt;'
+    + '&lt;h2 style="margin:0 0 12px;color:' + color + ';"&gt;' + title + '&lt;/h2&gt;'
+    + '&lt;div style="font-size:14.5px;line-height:1.6;"&gt;' + bodyHtml + '&lt;/div&gt;&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;';
+  return HtmlService.createHtmlOutput(html).setTitle(title);
+}
+
+// --- Helpers ---
+function getOrCreateCalendar_(name) {
+  var ds = CalendarApp.getCalendarsByName(name);
+  return ds.length &gt; 0 ? ds[0] : CalendarApp.createCalendar(name);
+}
+function deleteCalEvent_(eventId) {
+  try {
+    var ev = getOrCreateCalendar_(TEN_LICH_PHU).getEventById(eventId);
+    if (ev) ev.deleteEvent();
+  } catch (e) {}
+}
+function jsonResponse_(obj, cb) {
+  var str = JSON.stringify(obj);
+  if (cb &amp;&amp; /^[a-zA-Z0-9_$.]+$/.test(cb)) {
+    return ContentService.createTextOutput(cb + "(" + str + ");").setMimeType(ContentService.MimeType.JAVASCRIPT);
+  }
+  return ContentService.createTextOutput(str).setMimeType(ContentService.MimeType.JSON);
+}
+function splitEmails_(s) {
+  return String(s || "").split(/[;,\s]+/).map(function(x) { return x.trim(); }).filter(function(x) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(x); });
+}
+function formatDateVN_(ymd) {
+  var p = String(ymd || "").split("-");
+  return p.length === 3 ? (p[2] + "/" + p[1] + "/" + p[0]) : ymd;
+}
+function formatNowVN_() {
+  return Utilities.formatDate(new Date(), "Asia/Ho_Chi_Minh", "HH:mm dd/MM/yyyy");
+}
+function dayDiff_(dueYmd, todayYmd) {
+  var a = String(dueYmd || "").split("-").map(Number);
+  var b = String(todayYmd || "").split("-").map(Number);
+  if (a.length !== 3 || b.length !== 3) return 0;
+  return Math.round((Date.UTC(b[0], b[1] - 1, b[2]) - Date.UTC(a[0], a[1] - 1, a[2])) / 86400000);
+}
+function makeToken_() {
+  return Utilities.getUuid().replace(/-/g, "").slice(0, 14);
+}
+function escHtml_(s) {
+  return String(s || "").replace(/&amp;/g, "&amp;amp;").replace(/&lt;/g, "&amp;lt;").replace(/&gt;/g, "&amp;gt;").replace(/"/g, "&amp;quot;");
+}</pre>
+      </details>
+    </div>
+  </div>
+
+  <!-- MODAL 3: NHẬP MÃ PIN MỞ KHÓA ĐỒNG BỘ (CHỈ HỎI 1 LẦN TRÊN MỖI THIẾT BỊ) -->
+  <div class="modal-backdrop" id="pinModal">
+    <div class="modal modal-sm">
+      <div class="modal-head">
+        <h2>🔐 Nhập mã PIN bảo mật</h2>
+        <button class="btn btn-sm" onclick="closePinModal()">✕</button>
+      </div>
+      <p style="margin:0 0 12px; font-size:13.5px; color:var(--muted);">
+        Dữ liệu Google Sheets đang được bảo vệ bằng mã PIN. Bạn chỉ cần nhập 1 lần để đồng bộ trên thiết bị này.
+      </p>
+      <form onsubmit="submitPinUnlock(event)">
+        <input type="password" id="pinUnlockInput" class="input" placeholder="Nhập mã PIN..." required autocomplete="off" />
+        <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:14px;">
+          <button type="button" class="btn" onclick="closePinModal()">Để sau</button>
+          <button type="submit" class="btn btn-primary">🔓 Mở khóa &amp; Đồng bộ</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL 4: XÁC NHẬN XÓA -->
+  <div class="modal-backdrop" id="confirmModal" onclick="if(event.target===this) closeConfirmModal()">
+    <div class="modal modal-sm">
+      <div class="modal-head">
+        <h2>🗑️ Xác nhận xóa</h2>
+        <button class="btn btn-sm" onclick="closeConfirmModal()">✕</button>
+      </div>
+      <p id="confirmText" style="margin:0 0 14px; font-size:14px; color:#334155;"></p>
+      <div style="display:flex; justify-content:flex-end; gap:8px;">
+        <button class="btn" onclick="closeConfirmModal()">Hủy</button>
+        <button class="btn btn-danger-soft" onclick="executeDeleteTask()">Xóa ngay</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST & FLOATING ALARM CARDS -->
+  <div class="toast-stack" id="toastStack"></div>
+  <div class="alarm-stack" id="alarmStack"></div>
+
+  <script>
+    // =========================================================================
+    // CẤU HÌNH & BIỂU TƯỢNG (TỐI ƯU 1 BẢN BASE64 DUY NHẤT)
+    // =========================================================================
+    const DEFAULT_GAS_URL = "https://script.google.com/macros/s/AKfycbwBiFKAGCBi68Q7NmsrqT4bjgvV0jR7BTRhC_jf8cwp0I49N0b9eR0es-ncVjdDhwwHqQ/exec";
+    const LOCK_CLOUD_CONFIG = true;
+    const LOGO_DATA_URI = "data:image/jpeg;base64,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";
+
+    const STORAGE_KEY = "nhac_lich_co_ban_v1";
+    const GAS_URL_KEY = "nhac_lich_gas_url_v1";
+    const GAS_PIN_KEY = "nhac_lich_gas_pin_v8";
+    const SHEET_URL_KEY = "nhac_lich_sheet_url_v7";
+    const DELETED_QUEUE_KEY = "nhac_lich_deleted_queue_v8";
+    const FIRED_REM_KEY = "nhac_lich_fired_rem_v8";
+    const SNOOZE_KEY = "nhac_lich_snooze_v8";
+    const OVERDUE_LOG_KEY = "nhac_lich_overdue_notified_v1";
+
+    let tasks = [];
+    let currentTab = "all";
+    let pendingDeleteId = null;
+    let lastSyncText = "";
+    let lastRemainingQuota = null;
+
+    function getLocalDateStr(d) {
+      const dt = d || new Date();
+      return dt.getFullYear() + "-" + String(dt.getMonth() + 1).padStart(2, "0") + "-" + String(dt.getDate()).padStart(2, "0");
+    }
+    function getNowTimeDateVN() {
+      const d = new Date();
+      return String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0") + " "
+        + String(d.getDate()).padStart(2, "0") + "/" + String(d.getMonth() + 1).padStart(2, "0") + "/" + d.getFullYear();
+    }
+    function formatDateVN(ymd) {
+      const p = String(ymd || "").split("-");
+      return p.length === 3 ? `${p[2]}/${p[1]}/${p[0]}` : (ymd || "");
+    }
+    function formatHourLabel(hhmm) {
+      return "Trước " + String(hhmm || "17:00").replace(":", "h");
+    }
+    function escapeHtml(s) {
+      return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+    function escapeXml(s) {
+      return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
+    }
+    function parseEmailList(raw) {
+      const seen = new Set();
+      return String(raw || "").split(/[;,\s]+/).map(s => s.trim()).filter(s => {
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s)) return false;
+        const low = s.toLowerCase();
+        if (seen.has(low)) return false;
+        seen.add(low);
+        return true;
+      });
+    }
+
+    function readJsonLS(key, fallback) {
+      try { const v = localStorage.getItem(key); return v ? JSON.parse(v) : fallback; }
+      catch (e) { return fallback; }
+    }
+    function writeJsonLS(key, val) {
+      try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
+    }
+
+    function saveTasks() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(tasks)); }
+      catch (e) { showToast("Không thể lưu vào trình duyệt.", true); }
+    }
+
+    function loadTasks() {
+      const parsed = readJsonLS(STORAGE_KEY, []);
+      if (Array.isArray(parsed)) {
+        tasks = parsed.filter(t => t && !t.deleted).map(t => ({
+          id: t.id,
+          title: t.title || "",
+          assignee: t.assignee || "",
+          emails: t.emails || "",
+          dueDate: t.dueDate || getLocalDateStr(),
+          dueTime: t.dueTime || "17:00",
+          remindMinutes: parseInt(t.remindMinutes, 10) || 60,
+          repeat: t.repeat || "none",
+          note: t.note || "",
+          done: !!t.done,
+          synced: !!t.synced,
+          completedAt: t.completedAt || "",
+          completedBy: t.completedBy || "",
+          updatedAt: t.updatedAt || new Date().toISOString()
+        }));
+      }
+    }
+
+    // =========================================================================
+    // MENU, PHÍM TẮT (N / ESC) & MODAL THÊM / SỬA VIỆC
+    // =========================================================================
+    function toggleExcelMenu(ev) {
+      ev.stopPropagation();
+      document.getElementById("excelMenuDrop").classList.toggle("open");
+    }
+    function closeExcelMenu() {
+      const m = document.getElementById("excelMenuDrop");
+      if (m) m.classList.remove("open");
+    }
+    document.addEventListener("click", (e) => {
+      if (!e.target.closest(".menu-wrap")) closeExcelMenu();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeTaskModal(); closeCloudModal(); closeConfirmModal(); closePinModal(); closeExcelMenu();
+        return;
+      }
+      if ((e.key === "n" || e.key === "N") && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        const tag = (document.activeElement && document.activeElement.tagName || "").toLowerCase();
+        if (["input", "textarea", "select"].includes(tag)) return;
+        if (document.querySelector(".modal-backdrop.open")) return;
+        e.preventDefault();
+        openTaskModal();
+      }
+    });
+
+    function openTaskModal(editId) {
+      const t = editId ? tasks.find(x => x.id === editId) : null;
+      document.getElementById("taskModalTitle").textContent = t ? "✏️ Chỉnh sửa công việc" : "➕ Thêm công việc mới";
+      document.getElementById("btnSubmitTask").textContent = t ? "💾 Cập nhật" : "💾 Lưu";
+
+      if (t) {
+        document.getElementById("taskId").value = t.id;
+        document.getElementById("fTitle").value = t.title;
+        document.getElementById("fAssignee").value = t.assignee || "";
+        document.getElementById("fEmails").value = t.emails || "";
+        document.getElementById("fDate").value = t.dueDate;
+        document.getElementById("fTime").value = t.dueTime || "17:00";
+        document.getElementById("fRemind").value = String(t.remindMinutes || 60);
+        document.getElementById("fRepeat").value = t.repeat || "none";
+        document.getElementById("fNote").value = t.note || "";
+      } else {
+        document.getElementById("taskForm").reset();
+        document.getElementById("taskId").value = "";
+        document.getElementById("fDate").value = getLocalDateStr();
+        document.getElementById("fTime").value = "17:00";
+        document.getElementById("fRemind").value = "60";
+        document.getElementById("fRepeat").value = "none";
+      }
+      document.getElementById("fAutoSend").checked = Boolean(getGasUrl());
+      document.getElementById("taskModal").classList.add("open");
+      setTimeout(() => document.getElementById("fTitle").focus(), 40);
+    }
+
+    function closeTaskModal() { document.getElementById("taskModal").classList.remove("open"); }
+
+    async function handleSaveTask(e) {
+      e.preventDefault();
+      const id = document.getElementById("taskId").value;
+      const title = document.getElementById("fTitle").value.trim();
+      const assignee = document.getElementById("fAssignee").value.trim();
+      const emailsRaw = document.getElementById("fEmails").value.trim();
+      const dueDate = document.getElementById("fDate").value;
+      const dueTime = document.getElementById("fTime").value || "17:00";
+      const remindMinutes = parseInt(document.getElementById("fRemind").value, 10) || 60;
+      const repeat = document.getElementById("fRepeat").value || "none";
+      const note = document.getElementById("fNote").value.trim();
+      const autoSend = document.getElementById("fAutoSend").checked;
+
+      if (!title || !dueDate) { showToast("Vui lòng nhập Tên công việc và Ngày hạn!", true); return; }
+      const validEmails = parseEmailList(emailsRaw);
+      if (emailsRaw && validEmails.length === 0) { showToast("Địa chỉ email chưa đúng định dạng!", true); return; }
+
+      const cleanEmails = validEmails.join("; ");
+      const nowIso = new Date().toISOString();
+      let savedTask;
+
+      if (id) {
+        const idx = tasks.findIndex(x => x.id === id);
+        if (idx !== -1) {
+          tasks[idx] = {
+            ...tasks[idx],
+            title, assignee, emails: cleanEmails, dueDate, dueTime,
+            remindMinutes, repeat, note, synced: autoSend ? false : tasks[idx].synced, updatedAt: nowIso
+          };
+          savedTask = tasks[idx];
+        }
+      } else {
+        savedTask = {
+          id: "task_" + Date.now() + "_" + Math.floor(Math.random() * 1000),
+          title, assignee, emails: cleanEmails, dueDate, dueTime,
+          remindMinutes, repeat, note,
+          done: false, synced: false, completedAt: "", completedBy: "", updatedAt: nowIso
+        };
+        tasks.unshift(savedTask);
+      }
+
+      saveTasks();
+      closeTaskModal();
+      renderTasks();
+
+      if (getGasUrl() && navigator.onLine && savedTask) {
+        const shouldSendMail = autoSend && validEmails.length > 0 && !savedTask.done;
+        showToast(shouldSendMail ? "⏳ Đang lưu Sheets & gửi Mail/Calendar..." : "💾 Đang đồng bộ lên Sheets...");
+        const res = await postToGas({ action: "save_task", task: savedTask, sendMailCal: shouldSendMail });
+        if (handleUnauthorizedIfNeeded(res)) return;
+        if (res && res.status === "ok" && res.task) {
+          updateQuotaDisplay(res.remainingQuota);
+          const i = tasks.findIndex(x => x.id === savedTask.id);
+          if (i !== -1) tasks[i] = { ...tasks[i], ...res.task };
+          saveTasks(); renderTasks();
+          if (res.warning) showToast("⚠️ " + res.warning, true);
+          else showToast(res.mailSent ? "🚀 Đã lưu & gửi Mail + Calendar thành công!" : "✅ Đã lưu vào Google Sheets!");
+        } else if (res && res.status === "opaque") {
+          setTimeout(() => syncTwoWayWithCloud(false), 1800);
+          showToast(shouldSendMail ? "📨 Đã gửi lưu & gửi Mail/Calendar..." : "💾 Đã lưu lên Sheets!");
+        } else {
+          showToast("⚠️ Đã lưu trên máy (sẽ đồng bộ lại khi bấm Đồng bộ).", true);
+        }
+      } else {
+        showToast(navigator.onLine ? (id ? "✅ Đã cập nhật!" : "✅ Đã thêm công việc!") : "🟠 Đang ngoại tuyến – Đã lưu an toàn trên máy!");
+      }
+    }
+
+    function createLocalNextRepeat(doneTask) {
+      if (doneTask.repeat !== "weekly" && doneTask.repeat !== "monthly") return;
+      const p = String(doneTask.dueDate).split("-").map(Number);
+      if (p.length !== 3) return;
+      const dt = new Date(Date.UTC(p[0], p[1] - 1, p[2]));
+      if (doneTask.repeat === "weekly") dt.setUTCDate(dt.getUTCDate() + 7);
+      else dt.setUTCMonth(dt.getUTCMonth() + 1);
+      const nextDate = dt.getUTCFullYear() + "-" + String(dt.getUTCMonth() + 1).padStart(2, "0") + "-" + String(dt.getUTCDate()).padStart(2, "0");
+      if (tasks.some(x => x.title === doneTask.title && x.dueDate === nextDate)) return;
+
+      tasks.unshift({
+        id: "task_rep_" + Date.now() + "_" + Math.floor(Math.random() * 999),
+        title: doneTask.title, assignee: doneTask.assignee, emails: doneTask.emails,
+        dueDate: nextDate, dueTime: doneTask.dueTime || "17:00",
+        remindMinutes: doneTask.remindMinutes || 60, repeat: doneTask.repeat,
+        note: doneTask.note || "", done: false, synced: false,
+        completedAt: "", completedBy: "", updatedAt: new Date().toISOString()
+      });
+    }
+
+    async function toggleTaskDone(id) {
+      const t = tasks.find(x => x.id === id);
+      if (!t) return;
+      t.done = !t.done;
+      t.completedAt = t.done ? getNowTimeDateVN() : "";
+      t.completedBy = t.done ? "Cập nhật trên App" : "";
+      t.updatedAt = new Date().toISOString();
+
+      // Clear active snooze if marked done
+      if (t.done) {
+        const sn = readJsonLS(SNOOZE_KEY, {});
+        if (sn[id]) { delete sn[id]; writeJsonLS(SNOOZE_KEY, sn); }
+      }
+
+      if (t.done && (!getGasUrl() || !navigator.onLine)) createLocalNextRepeat(t);
+      saveTasks();
+      renderTasks();
+
+      if (getGasUrl() && navigator.onLine) {
+        const res = await postToGas({
+          action: "update_status", id: t.id, done: t.done,
+          completedAt: t.completedAt, completedBy: t.completedBy, updatedAt: t.updatedAt
+        });
+        if (handleUnauthorizedIfNeeded(res)) return;
+        if (res && res.status === "ok" && res.nextTask) {
+          if (!tasks.some(x => x.id === res.nextTask.id)) {
+            tasks.unshift(res.nextTask);
+            saveTasks(); renderTasks();
+            showToast(`🔁 Đã tự tạo kỳ lặp tiếp theo (${formatDateVN(res.nextTask.dueDate)}) & lên lịch Calendar!`);
+          }
+        } else if (res && res.status === "opaque" && t.done && t.repeat !== "none") {
+          setTimeout(() => syncTwoWayWithCloud(false), 1800);
+        }
+      }
+    }
+
+    function askDeleteTask(id) {
+      const t = tasks.find(x => x.id === id);
+      if (!t) return;
+      pendingDeleteId = id;
+      document.getElementById("confirmText").textContent = `Xóa công việc "${t.title}"?`;
+      document.getElementById("confirmModal").classList.add("open");
+    }
+    function closeConfirmModal() {
+      pendingDeleteId = null;
+      document.getElementById("confirmModal").classList.remove("open");
+    }
+    function executeDeleteTask() {
+      if (!pendingDeleteId) return;
+      const delId = pendingDeleteId;
+      tasks = tasks.filter(t => t.id !== delId);
+      saveTasks();
+      closeConfirmModal();
+      renderTasks();
+
+      if (getGasUrl() && navigator.onLine) {
+        postToGas({ action: "delete_task", id: delId }).then(handleUnauthorizedIfNeeded);
+      } else if (getGasUrl()) {
+        const dq = readJsonLS(DELETED_QUEUE_KEY, []);
+        if (!dq.includes(delId)) { dq.push(delId); writeJsonLS(DELETED_QUEUE_KEY, dq); }
+      }
+      showToast("🗑️ Đã xóa công việc.");
+    }
+
+    // =========================================================================
+    // HIỂN THỊ DANH SÁCH & THANH TỔNG QUAN
+    // =========================================================================
+    function getTaskStatusMeta(task) {
+      const now = new Date();
+      const todayStr = getLocalDateStr(now);
+      const dueDt = new Date(`${task.dueDate}T${task.dueTime || "17:00"}:00`);
+      const diffMs = !isNaN(dueDt.getTime()) ? (now.getTime() - dueDt.getTime()) : -1;
+      const isOverdue = !task.done && diffMs > 0;
+      const isToday = !task.done && task.dueDate === todayStr;
+
+      let overdueText = "";
+      if (isOverdue) {
+        const d = Math.floor(diffMs / 86400000);
+        const h = Math.floor(diffMs / 3600000);
+        const m = Math.max(1, Math.floor(diffMs / 60000));
+        overdueText = d >= 1 ? `Quá hạn ${d} ngày` : (h >= 1 ? `Quá hạn ${h} giờ` : `Quá hạn ${m} phút`);
+      }
+      return { isOverdue, isToday, dueDt, overdueText };
+    }
+
+    function setFilterTab(tab) {
+      currentTab = tab;
+      document.querySelectorAll(".kpi-pill").forEach(btn => btn.classList.toggle("active", btn.dataset.tab === tab));
+      renderTasks();
+    }
+    function remindLabel(mins) {
+      const m = parseInt(mins, 10);
+      return m === 15 ? "15 phút" : (m === 1440 ? "1 ngày" : "1 giờ");
+    }
+    function repeatLabel(rep) {
+      return rep === "weekly" ? "🔁 Hằng tuần" : (rep === "monthly" ? "🔁 Hằng tháng" : "");
+    }
+
+    function renderTasks() {
+      let cActive = 0, cToday = 0, cOverdue = 0, cDone = 0, cUnsynced = 0;
+      tasks.forEach(t => {
+        const meta = getTaskStatusMeta(t);
+        if (t.done) cDone++;
+        else {
+          cActive++;
+          if (!t.synced && parseEmailList(t.emails).length > 0) cUnsynced++;
+        }
+        if (meta.isToday) cToday++;
+        if (meta.isOverdue) cOverdue++;
+      });
+
+      const total = tasks.length;
+      const pct = total > 0 ? Math.round((cDone / total) * 100) : 0;
+
+      document.getElementById("statTotal").textContent = total;
+      document.getElementById("statActive").textContent = cActive;
+      document.getElementById("statToday").textContent = cToday;
+      document.getElementById("statOverdue").textContent = cOverdue;
+      document.getElementById("statDone").textContent = cDone;
+      document.getElementById("progressFill").style.width = pct + "%";
+      document.getElementById("progressMeta").textContent = `${pct}% (${cDone}/${total} xong)`;
+
+      const topSendBtn = document.getElementById("btnTopSend");
+      if (topSendBtn) {
+        if (cUnsynced > 0) {
+          topSendBtn.style.display = "inline-flex";
+          topSendBtn.textContent = `🚀 Gửi Mail/Cal (${cUnsynced})`;
+        } else {
+          topSendBtn.style.display = "none";
+        }
+      }
+
+      const cloudBtn = document.getElementById("btnCloudStatus");
+      if (cloudBtn) cloudBtn.textContent = getGasUrl() ? (getGasPin() ? "⚙️ Cloud 🔐" : "⚙️ Đã nối Cloud") : "⚙️ Kết nối";
+
+      const syncHint = document.getElementById("syncStateHint");
+      if (syncHint) {
+        if (!navigator.onLine) syncHint.textContent = "🟠 Ngoại tuyến (tự đồng bộ khi có mạng)";
+        else syncHint.textContent = lastSyncText ? `☁️ Đồng bộ: ${lastSyncText}` : (getGasUrl() ? "☁️ Google Sheets sẵn sàng" : "💾 Đang lưu trên máy");
+      }
+
+      const q = (document.getElementById("searchInput").value || "").trim().toLowerCase();
+      const filtered = tasks.filter(t => {
+        const meta = getTaskStatusMeta(t);
+        if (currentTab === "active" && t.done) return false;
+        if (currentTab === "today" && !meta.isToday) return false;
+        if (currentTab === "overdue" && !meta.isOverdue) return false;
+        if (currentTab === "done" && !t.done) return false;
+        if (q && !`${t.title} ${t.assignee} ${t.emails} ${t.note}`.toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      filtered.sort((a, b) => {
+        if (a.done !== b.done) return a.done ? 1 : -1;
+        return (`${a.dueDate}T${a.dueTime}`).localeCompare(`${b.dueDate}T${b.dueTime}`);
+      });
+
+      const listEl = document.getElementById("taskList");
+      if (filtered.length === 0) {
+        listEl.innerHTML = `<div class="empty-state">Chưa có công việc nào ở mục này. Bấm <strong>＋ Thêm việc</strong> (hoặc phím <strong>N</strong>) để tạo nhanh.</div>`;
+        return;
+      }
+
+      listEl.innerHTML = filtered.map(t => {
+        const meta = getTaskStatusMeta(t);
+        const itemCls = t.done ? "is-done" : (meta.isOverdue ? "is-overdue" : (meta.isToday ? "is-today" : ""));
+        const timeBadge = t.done
+          ? `<span class="badge b-done">✅ Đã xong</span>`
+          : meta.isOverdue
+            ? `<span class="badge b-overdue">⚠️ ${escapeHtml(meta.overdueText)}</span>`
+            : meta.isToday
+              ? `<span class="badge b-today">📌 Hôm nay</span>`
+              : `<span class="badge b-upcoming">🗓️ Sắp tới</span>`;
+
+        const repTxt = repeatLabel(t.repeat);
+        const repBadge = repTxt ? `<span class="badge b-rep">${repTxt}</span>` : "";
+
+        const emails = parseEmailList(t.emails);
+        const syncBadge = emails.length > 0
+          ? (t.synced ? `<span class="badge b-synced">✓ Đã gửi</span>` : `<span class="badge b-pending">⏳ Chưa gửi</span>`)
+          : "";
+
+        const chipsHtml = emails.length > 0
+          ? `<div class="email-chips">${emails.map(em => `<span class="email-chip">✉️ ${escapeHtml(em)}</span>`).join("")}</div>`
+          : "";
+
+        const isUrlNote = /^https?:\/\//i.test(t.note || "");
+        const noteHtml = t.note
+          ? `<div class="task-note">${isUrlNote ? `🔗 <a href="${escapeHtml(t.note)}" target="_blank" rel="noopener" style="color:var(--primary);font-weight:700;">Mở liên kết đính kèm ↗</a>` : "📝 " + escapeHtml(t.note)}</div>`
+          : "";
+
+        const doneHtml = (t.done && (t.completedAt || t.completedBy))
+          ? `<div class="done-stamp">✓ ${escapeHtml(t.completedBy || "Hoàn thành")}${t.completedAt ? " • " + escapeHtml(t.completedAt) : ""}</div>`
+          : "";
+
+        return `
+          <div class="task-item ${itemCls}">
+            <input type="checkbox" class="task-check" ${t.done ? "checked" : ""} onchange="toggleTaskDone('${escapeHtml(t.id)}')" title="Đánh dấu hoàn thành" />
+            <div class="task-body">
+              <div class="task-top">
+                <span class="task-title">${escapeHtml(t.title)}</span>
+                ${timeBadge}${repBadge}${syncBadge}
+              </div>
+              <div class="task-meta">
+                <span class="deadline-txt">⏰ ${formatHourLabel(t.dueTime)} • ${formatDateVN(t.dueDate)}</span>
+                ${t.assignee ? `<span>👤 ${escapeHtml(t.assignee)}</span>` : ""}
+                <span>🔔 Trước ${remindLabel(t.remindMinutes)}</span>
+              </div>
+              ${chipsHtml}
+              ${noteHtml}
+              ${doneHtml}
+            </div>
+            <div class="task-actions">
+              <button class="btn btn-sm" onclick="exportSingleIcs('${escapeHtml(t.id)}')" title="Tải file .ICS">📆</button>
+              <button class="btn btn-sm btn-soft" onclick="openTaskModal('${escapeHtml(t.id)}')">✏️</button>
+              <button class="btn btn-sm btn-danger-soft" onclick="askDeleteTask('${escapeHtml(t.id)}')">🗑️</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    // =========================================================================
+    // PURE-JS EXCEL (.XLSX) TẠO MẪU • NHẬP FILE (TỰ ĐẨY SHEETS) • XUẤT BÁO CÁO
+    // =========================================================================
+    const CRC32_TABLE = (() => {
+      const tbl = new Uint32Array(256);
+      for (let i = 0; i < 256; i++) {
+        let c = i;
+        for (let k = 0; k < 8; k++) c = (c & 1) ? (0xedb88320 ^ (c >>> 1)) : (c >>> 1);
+        tbl[i] = c >>> 0;
+      }
+      return tbl;
+    })();
+    function crc32(bytes) {
+      let crc = 0xffffffff;
+      for (let i = 0; i < bytes.length; i++) crc = CRC32_TABLE[(crc ^ bytes[i]) & 0xff] ^ (crc >>> 8);
+      return (crc ^ 0xffffffff) >>> 0;
+    }
+    function buildStoreZip(files) {
+      const enc = new TextEncoder(), localParts = [], centralParts = [];
+      let offset = 0;
+      files.forEach(f => {
+        const nameBytes = enc.encode(f.name);
+        const dataBytes = (f.data instanceof Uint8Array) ? f.data : enc.encode(f.data);
+        const crc = crc32(dataBytes), size = dataBytes.length;
+
+        const lh = new Uint8Array(30 + nameBytes.length), ldv = new DataView(lh.buffer);
+        ldv.setUint32(0, 0x04034b50, true); ldv.setUint16(4, 20, true); ldv.setUint16(6, 0x0800, true);
+        ldv.setUint32(14, crc, true); ldv.setUint32(18, size, true); ldv.setUint32(22, size, true);
+        ldv.setUint16(26, nameBytes.length, true); lh.set(nameBytes, 30);
+        localParts.push(lh, dataBytes);
+
+        const ch = new Uint8Array(46 + nameBytes.length), cdv = new DataView(ch.buffer);
+        cdv.setUint32(0, 0x02014b50, true); cdv.setUint16(4, 20, true); cdv.setUint16(6, 20, true); cdv.setUint16(8, 0x0800, true);
+        cdv.setUint32(16, crc, true); cdv.setUint32(20, size, true); cdv.setUint32(24, size, true);
+        cdv.setUint16(28, nameBytes.length, true); cdv.setUint32(42, offset, true);
+        ch.set(nameBytes, 46); centralParts.push(ch);
+        offset += lh.length + size;
+      });
+      const centralSize = centralParts.reduce((s, p) => s + p.length, 0);
+      const eocd = new Uint8Array(22), edv = new DataView(eocd.buffer);
+      edv.setUint32(0, 0x06054b50, true); edv.setUint16(8, files.length, true); edv.setUint16(10, files.length, true);
+      edv.setUint32(12, centralSize, true); edv.setUint32(16, offset, true);
+      return new Blob([...localParts, ...centralParts, eocd], { type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" });
+    }
+    function colLetter(idx) {
+      let s = "", n = idx + 1;
+      while (n > 0) { const m = (n - 1) % 26; s = String.fromCharCode(65 + m) + s; n = Math.floor((n - 1) / 26); }
+      return s;
+    }
+    function makeSheetXml(rows, widths) {
+      const colsXml = widths.map((w, i) => `<col min="${i + 1}" max="${i + 1}" width="${w}" customWidth="1"/>`).join("");
+      const rowsXml = rows.map((row, rIdx) => {
+        const cells = row.map((val, cIdx) => {
+          const ref = colLetter(cIdx) + (rIdx + 1);
+          return `<c r="${ref}" t="inlineStr" s="${rIdx === 0 ? 1 : 2}"><is><t>${escapeXml(val)}</t></is></c>`;
+        }).join("");
+        return `<row r="${rIdx + 1}" ht="${rIdx === 0 ? 25 : 22}" customHeight="1">${cells}</row>`;
+      }).join("");
+      return `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews><cols>${colsXml}</cols><sheetData>${rowsXml}</sheetData></worksheet>`;
+    }
+    function buildWorkbookBlob(sheetsDef) {
+      const stylesXml = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><fonts count="2"><font><sz val="11"/><color rgb="FF132A2C"/><name val="Calibri"/></font><font><b/><sz val="11"/><color rgb="FFFFFFFF"/><name val="Calibri"/></font></fonts><fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF0F766E"/><bgColor indexed="64"/></patternFill></fill></fills><borders count="2"><border><left/><right/><top/><bottom/><diagonal/></border><border><left style="thin"><color rgb="FFC7DAD7"/></left><right style="thin"><color rgb="FFC7DAD7"/></right><top style="thin"><color rgb="FFC7DAD7"/></top><bottom style="thin"><color rgb="FFC7DAD7"/></bottom><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="3"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="2" borderId="1" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center" wrapText="1"/></xf><xf numFmtId="0" fontId="0" fillId="0" borderId="1" xfId="0" applyBorder="1" applyAlignment="1"><alignment vertical="center" wrapText="1"/></xf></cellXfs></styleSheet>`;
+      const overrides = sheetsDef.map((_, i) => `<Override PartName="/xl/worksheets/sheet${i + 1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`).join("");
+      const contentTypesXml = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/>${overrides}<Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>`;
+      const rootRelsXml = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>`;
+      const sheetTags = sheetsDef.map((s, i) => `<sheet name="${escapeXml(s.name)}" sheetId="${i + 1}" r:id="rId${i + 1}"/>`).join("");
+      const workbookXml = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets>${sheetTags}</sheets></workbook>`;
+      const relTags = sheetsDef.map((_, i) => `<Relationship Id="rId${i + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet${i + 1}.xml"/>`).join("")
+        + `<Relationship Id="rId${sheetsDef.length + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/>`;
+      const wbRelsXml = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relTags}</Relationships>`;
+      const zipFiles = [
+        { name: "[Content_Types].xml", data: contentTypesXml },
+        { name: "_rels/.rels", data: rootRelsXml },
+        { name: "xl/workbook.xml", data: workbookXml },
+        { name: "xl/_rels/workbook.xml.rels", data: wbRelsXml },
+        { name: "xl/styles.xml", data: stylesXml }
+      ];
+      sheetsDef.forEach((s, i) => zipFiles.push({ name: `xl/worksheets/sheet${i + 1}.xml`, data: makeSheetXml(s.rows, s.widths) }));
+      return buildStoreZip(zipFiles);
+    }
+
+    function downloadExcelTemplate() {
+      const today = getLocalDateStr();
+      const headers = ["TenCongViec", "NguoiPhuTrach", "EmailNguoiNhan", "NgayHan", "GioChot", "NhacTruocPhut", "LapLai", "GhiChu"];
+      const sample = ["Nộp báo cáo tuần", "Nguyễn Văn A", "a@gmail.com; b@congty.com", today, "17:00", "60", "Hằng tuần", "Gửi bản PDF qua email"];
+      const guide = [
+        ["Cột", "Tên cột", "Hướng dẫn nhập"],
+        ["A", "TenCongViec", "Tên công việc (Bắt buộc)."],
+        ["B", "NguoiPhuTrach", "Tên người phụ trách."],
+        ["C", "EmailNguoiNhan", "1 hoặc nhiều email cách nhau bằng dấu ; hoặc ,"],
+        ["D", "NgayHan", "DD/MM/YYYY hoặc YYYY-MM-DD (Bắt buộc)."],
+        ["E", "GioChot", "Giờ hoàn thành dạng HH:MM (VD: 17:00)."],
+        ["F", "NhacTruocPhut", "15 (15 phút), 60 (1 giờ) hoặc 1440 (1 ngày)."],
+        ["G", "LapLai", "Không / Hằng tuần / Hằng tháng."],
+        ["H", "GhiChu", "Ghi chú ngắn hoặc link họp (không bắt buộc)."]
+      ];
+      const blob = buildWorkbookBlob([
+        { name: "LichLamViec", rows: [headers, sample], widths: [30, 20, 32, 14, 12, 15, 14, 28] },
+        { name: "HuongDan", rows: guide, widths: [8, 20, 56] }
+      ]);
+      downloadBlob(blob, "Mau_Lich_Lam_Viec_v8.xlsx");
+      showToast("⬇️ Đã tải file mẫu Mau_Lich_Lam_Viec_v8.xlsx!");
+    }
+
+    function exportTasksToExcel() {
+      if (tasks.length === 0) { showToast("Chưa có công việc nào để xuất báo cáo!", true); return; }
+      const rows = [["Tên công việc", "Phụ trách", "Email nhận nhắc", "Ngày hạn", "Giờ chốt", "Lặp lại", "Trạng thái", "Hoàn thành lúc", "Người xác nhận", "Ghi chú"]];
+      tasks.forEach(t => {
+        const meta = getTaskStatusMeta(t);
+        const st = t.done ? "Đã hoàn thành" : (meta.isOverdue ? meta.overdueText : (meta.isToday ? "Hôm nay" : "Đang làm"));
+        rows.push([t.title, t.assignee, t.emails, formatDateVN(t.dueDate), t.dueTime, repeatLabel(t.repeat) || "Không", st, t.completedAt, t.completedBy, t.note]);
+      });
+      const blob = buildWorkbookBlob([{ name: "BaoCaoTienDo", rows, widths: [30, 18, 28, 13, 10, 13, 16, 18, 20, 26] }]);
+      downloadBlob(blob, `Bao_Cao_Cong_Viec_${getLocalDateStr()}.xlsx`);
+      showToast("📤 Đã xuất báo cáo tiến độ ra file Excel (.XLSX)!");
+    }
+
+    function parseCsvLine(line, delimiter) {
+      const result = []; let cur = "", inQ = false;
+      for (let i = 0; i < line.length; i++) {
+        const ch = line[i];
+        if (ch === '"') { if (inQ && line[i + 1] === '"') { cur += '"'; i++; } else inQ = !inQ; }
+        else if (ch === delimiter && !inQ) { result.push(cur.trim()); cur = ""; }
+        else cur += ch;
+      }
+      result.push(cur.trim());
+      return result;
+    }
+    function normalizeDateInput(raw) {
+      const s = String(raw || "").trim();
+      if (!s) return null;
+      if (/^\d{4}-\d{1,2}-\d{1,2}/.test(s)) {
+        const [y, m, d] = s.slice(0, 10).split("-");
+        return `${y}-${m.padStart(2, "0")}-${d.padStart(2, "0")}`;
+      }
+      if (/^\d{1,2}\/\d{1,2}\/\d{4}$/.test(s)) {
+        const [d, m, y] = s.split("/");
+        return `${y}-${m.padStart(2, "0")}-${d.padStart(2, "0")}`;
+      }
+      const num = Number(s);
+      if (!isNaN(num) && num > 20000 && num < 100000) {
+        const dt = new Date(Date.UTC(1899, 11, 30) + Math.floor(num) * 86400000);
+        return dt.getUTCFullYear() + "-" + String(dt.getUTCMonth() + 1).padStart(2, "0") + "-" + String(dt.getUTCDate()).padStart(2, "0");
+      }
+      return null;
+    }
+    function normalizeTimeInput(raw) {
+      const s = String(raw || "").trim();
+      if (!s) return "17:00";
+      const num = Number(s);
+      if (!isNaN(num) && num >= 0 && num < 1) {
+        const mins = Math.round(num * 1440) % 1440;
+        return String(Math.floor(mins / 60)).padStart(2, "0") + ":" + String(mins % 60).padStart(2, "0");
+      }
+      const m = s.match(/(\d{1,2})\s*[:hH]\s*(\d{2})?/);
+      if (m) return String(Math.min(23, +m[1])).padStart(2, "0") + ":" + String(m[2] ? Math.min(59, +m[2]) : 0).padStart(2, "0");
+      return "17:00";
+    }
+    function normHeaderKey(s) {
+      return String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/gi, "d").toLowerCase().replace(/[^a-z0-9]/g, "");
+    }
+
+    function importRowsMatrix(rows, label) {
+      if (!Array.isArray(rows) || rows.length < 2) { showToast(`File ${label} không có dữ liệu!`, true); return; }
+      const hKeys = rows[0].map(normHeaderKey);
+      const findCol = (cands, fb) => { for (const c of cands) { const i = hKeys.indexOf(c); if (i !== -1) return i; } return fb; };
+
+      const idxTitle = findCol(["tencongviec", "congviec", "tieude"], 0);
+      const idxAssignee = findCol(["nguoiphutrach", "phutrach", "nguoinhan"], 1);
+      const idxEmails = findCol(["emailnguoinhan", "email", "emails"], 2);
+      const idxDate = findCol(["ngayhan", "ngayhethan", "ngayhoanthanh"], 3);
+      const idxTime = findCol(["giochot", "giophaihoanthanh", "giohan"], 4);
+      const idxRemind = findCol(["nhactruocphut", "nhactruoc"], 5);
+      const idxRepeat = findCol(["laplai", "repeat"], -1);
+      const idxNote = findCol(["ghichu", "mota"], 7);
+
+      const dupKey = (t, d, tm, em) => `${String(t).trim().toLowerCase()}|${d}|${tm}|${parseEmailList(em).sort().join(";")}`;
+      const existing = new Set(tasks.map(t => dupKey(t.title, t.dueDate, t.dueTime, t.emails)));
+      let added = 0, skipped = 0;
+
+      for (let i = 1; i < rows.length; i++) {
+        const cols = rows[i] || [];
+        const title = String(cols[idxTitle] || "").trim();
+        const dueDate = normalizeDateInput(cols[idxDate]);
+        if (!title || !dueDate) continue;
+        const dueTime = normalizeTimeInput(cols[idxTime]);
+        const emails = parseEmailList(cols[idxEmails]).join("; ");
+        const k = dupKey(title, dueDate, dueTime, emails);
+        if (existing.has(k)) { skipped++; continue; }
+        existing.add(k);
+
+        const repRaw = idxRepeat >= 0 ? String(cols[idxRepeat] || "").toLowerCase() : "";
+        const repeat = (repRaw.includes("tuần") || repRaw.includes("tuan") || repRaw === "weekly") ? "weekly"
+          : ((repRaw.includes("tháng") || repRaw.includes("thang") || repRaw === "monthly") ? "monthly" : "none");
+        const rm = parseInt(cols[idxRemind], 10);
+
+        tasks.unshift({
+          id: "task_imp_" + Date.now() + "_" + i,
+          title, assignee: String(cols[idxAssignee] || "").trim(),
+          emails, dueDate, dueTime,
+          remindMinutes: [15, 60, 1440].includes(rm) ? rm : 60,
+          repeat, note: String(cols[idxNote] || "").trim(),
+          done: false, synced: false, completedAt: "", completedBy: "",
+          updatedAt: new Date().toISOString()
+        });
+        added++;
+      }
+
+      if (added > 0) {
+        saveTasks(); renderTasks();
+        showToast(`⬆️ Đã nhập ${added} công việc mới` + (skipped ? ` (bỏ qua ${skipped} trùng).` : "!"));
+        // Tự động đẩy các dòng vừa nhập lên Google Sheets để máy khác thấy ngay
+        if (getGasUrl() && navigator.onLine) syncTwoWayWithCloud(false);
+      } else {
+        showToast(skipped ? `ℹ️ Toàn bộ ${skipped} dòng đã tồn tại.` : "Không có dòng hợp lệ nào!", !skipped);
+      }
+    }
+
+    async function inflateRawBytes(bytes) {
+      if (typeof DecompressionStream === "undefined") throw new Error("Trình duyệt chưa hỗ trợ đọc .xlsx nén, hãy dùng định dạng .CSV!");
+      const ds = new DecompressionStream("deflate-raw");
+      const ab = await new Response(new Blob([bytes]).stream().pipeThrough(ds)).arrayBuffer();
+      return new Uint8Array(ab);
+    }
+    async function unzipEntries(ab) {
+      const u8 = new Uint8Array(ab), dv = new DataView(ab);
+      let eocd = -1;
+      for (let i = u8.length - 22; i >= Math.max(0, u8.length - 65558); i--) {
+        if (dv.getUint32(i, true) === 0x06054b50) { eocd = i; break; }
+      }
+      if (eocd === -1) throw new Error("File Excel (.xlsx) không hợp lệ.");
+      const cdSize = dv.getUint32(eocd + 12, true), cdOffset = dv.getUint32(eocd + 16, true);
+      const dec = new TextDecoder("utf-8"), entries = {};
+      let ptr = cdOffset;
+      while (ptr < cdOffset + cdSize) {
+        if (dv.getUint32(ptr, true) !== 0x02014b50) break;
+        const method = dv.getUint16(ptr + 10, true), compSize = dv.getUint32(ptr + 20, true);
+        const nameLen = dv.getUint16(ptr + 28, true), extraLen = dv.getUint16(ptr + 30, true), cmtLen = dv.getUint16(ptr + 32, true);
+        const localOff = dv.getUint32(ptr + 42, true);
+        const name = dec.decode(u8.subarray(ptr + 46, ptr + 46 + nameLen));
+        const lName = dv.getUint16(localOff + 26, true), lExtra = dv.getUint16(localOff + 28, true);
+        const raw = u8.subarray(localOff + 30 + lName + lExtra, localOff + 30 + lName + lExtra + compSize);
+        if (name === "xl/sharedStrings.xml" || name === "xl/worksheets/sheet1.xml") {
+          const out = method === 0 ? raw : (method === 8 ? await inflateRawBytes(raw) : null);
+          if (out) entries[name] = dec.decode(out);
+        }
+        ptr += 46 + nameLen + extraLen + cmtLen;
+      }
+      return entries;
+    }
+    function colRefToIndex(ref) {
+      const m = String(ref || "").match(/^([A-Z]+)/i);
+      if (!m) return 0;
+      let idx = 0;
+      for (const ch of m[1].toUpperCase()) idx = idx * 26 + (ch.charCodeAt(0) - 64);
+      return idx - 1;
+    }
+    async function parseXlsxToRows(ab) {
+      const entries = await unzipEntries(ab), parser = new DOMParser(), ss = [];
+      if (entries["xl/sharedStrings.xml"]) {
+        const doc = parser.parseFromString(entries["xl/sharedStrings.xml"], "application/xml");
+        for (const si of doc.getElementsByTagName("si")) {
+          let txt = "";
+          for (const t of si.getElementsByTagName("t")) txt += t.textContent || "";
+          ss.push(txt);
+        }
+      }
+      if (!entries["xl/worksheets/sheet1.xml"]) throw new Error("Không tìm thấy sheet dữ liệu.");
+      const sheetDoc = parser.parseFromString(entries["xl/worksheets/sheet1.xml"], "application/xml");
+      const rows = [];
+      for (const rNode of sheetDoc.getElementsByTagName("row")) {
+        const arr = []; let hasVal = false;
+        const cells = rNode.getElementsByTagName("c");
+        for (let c = 0; c < cells.length; c++) {
+          const cell = cells[c], ref = cell.getAttribute("r") || "", t = cell.getAttribute("t") || "";
+          const idx = ref ? colRefToIndex(ref) : c;
+          let val = "";
+          if (t === "s") { const v = cell.getElementsByTagName("v")[0]; val = v ? (ss[parseInt(v.textContent, 10)] || "") : ""; }
+          else if (t === "inlineStr") { for (const tn of cell.getElementsByTagName("t")) val += tn.textContent || ""; }
+          else { const v = cell.getElementsByTagName("v")[0]; val = v ? (v.textContent || "") : ""; }
+          if (String(val).trim() !== "") hasVal = true;
+          arr[idx] = String(val).trim();
+        }
+        if (hasVal) rows.push(arr);
+      }
+      return rows;
+    }
+    async function handleScheduleUpload(e) {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const lower = file.name.toLowerCase();
+      try {
+        if (lower.endsWith(".xlsx")) importRowsMatrix(await parseXlsxToRows(await file.arrayBuffer()), "Excel");
+        else if (lower.endsWith(".csv")) {
+          const text = (await file.text()).replace(/^\uFEFF/, "");
+          const lines = text.split(/\r?\n/).filter(l => l.trim());
+          const delim = (lines[0] && lines[0].split(";").length > lines[0].split(",").length) ? ";" : ",";
+          importRowsMatrix(lines.map(l => parseCsvLine(l, delim)), "CSV");
+        } else showToast("Vui lòng chọn file .xlsx hoặc .csv!", true);
+      } catch (err) { showToast("❌ Lỗi đọc file: " + (err.message || err), true); }
+      finally { e.target.value = ""; }
+    }
+
+    // =========================================================================
+    // XUẤT .ICS RIÊNG
+    // =========================================================================
+    function exportSingleIcs(id) {
+      const t = tasks.find(x => x.id === id);
+      if (!t) return;
+      const endDt = new Date(`${t.dueDate}T${t.dueTime || "17:00"}:00`);
+      const startDt = new Date(endDt.getTime() - 3600000);
+      const utc = d => d.toISOString().replace(/[-:]/g, "").split(".")[0] + "Z";
+      const escI = s => String(s || "").replace(/\\/g, "\\\\").replace(/\n/g, "\\n").replace(/,/g, "\\,").replace(/;/g, "\\;");
+      const lines = [
+        "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//NhacLichLamViec//VI",
+        "BEGIN:VEVENT", "UID:" + t.id + "@nhaclich.local",
+        "DTSTAMP:" + utc(new Date()), "DTSTART:" + utc(startDt), "DTEND:" + utc(endDt),
+        "SUMMARY:" + escI(`${t.title} (${formatHourLabel(t.dueTime)})`),
+        "DESCRIPTION:" + escI(`Phụ trách: ${t.assignee || "—"}\nGhi chú: ${t.note || "—"}`),
+        ...(t.repeat === "weekly" ? ["RRULE:FREQ=WEEKLY"] : (t.repeat === "monthly" ? ["RRULE:FREQ=MONTHLY"] : [])),
+        "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + escI(t.title),
+        "TRIGGER:-PT" + (t.remindMinutes || 60) + "M", "END:VALARM",
+        "END:VEVENT", "END:VCALENDAR"
+      ];
+      downloadBlob(new Blob([lines.join("\r\n")], { type: "text/calendar;charset=utf-8;" }), `Lich_${t.dueDate}.ics`);
+      showToast("📆 Đã tải file .ICS!");
+    }
+    function downloadBlob(blob, filename) {
+      const u = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = u; a.download = filename;
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(u), 1000);
+    }
+
+    // =========================================================================
+    // NHẮC VIỆC BỀN BỈ (SNOOZE & FIRED LƯU TRONG LOCALSTORAGE – KHÔNG MẤT KHI F5)
+    // =========================================================================
+    function updateNotifyBtnUI() {
+      const btn = document.getElementById("btnNotify");
+      if (!("Notification" in window)) { btn.textContent = "🔕"; return; }
+      btn.textContent = Notification.permission === "granted" ? "🔔 Bật" : "🔔";
+      btn.classList.toggle("btn-soft", Notification.permission === "granted");
+    }
+    function requestNotificationPermission() {
+      if (!("Notification" in window)) { showToast("Trình duyệt không hỗ trợ thông báo đẩy.", true); return; }
+      Notification.requestPermission().then(p => {
+        updateNotifyBtnUI();
+        if (p === "granted") { playChimeSound(false); showToast("✅ Đã bật thông báo trình duyệt!"); }
+        else showToast("Chưa cấp quyền thông báo trình duyệt (thẻ nhắc nổi vẫn hoạt động).", true);
+      });
+    }
+    function playChimeSound(isUrgent) {
+      try {
+        const ctx = new (window.AudioContext || window.webkitAudioContext)();
+        const now = ctx.currentTime;
+        const notes = isUrgent ? [659.25, 587.33, 659.25, 880] : [523.25, 659.25, 783.99];
+        notes.forEach((f, i) => {
+          const o = ctx.createOscillator(), g = ctx.createGain();
+          o.type = isUrgent ? "triangle" : "sine";
+          o.frequency.setValueAtTime(f, now + i * 0.13);
+          g.gain.setValueAtTime(0.001, now + i * 0.13);
+          g.gain.exponentialRampToValueAtTime(0.14, now + i * 0.13 + 0.02);
+          g.gain.exponentialRampToValueAtTime(0.001, now + i * 0.13 + 0.32);
+          o.connect(g); g.connect(ctx.destination);
+          o.start(now + i * 0.13); o.stop(now + i * 0.13 + 0.34);
+        });
+      } catch (e) {}
+    }
+    function showAlarmCard(task, label, isOverdue) {
+      playChimeSound(!!isOverdue);
+      const stack = document.getElementById("alarmStack");
+      const cardId = "alarm_" + Date.now() + "_" + Math.floor(Math.random() * 999);
+      const card = document.createElement("div");
+      card.className = "alarm-card" + (isOverdue ? " is-overdue" : "");
+      card.id = cardId;
+      card.innerHTML = `
+        <div style="font-size:12px; font-weight:700; color:${isOverdue ? "#fda4af" : "#fde047"}; margin-bottom:4px;">${isOverdue ? "⚠️" : "⏰"} ${escapeHtml(label)}</div>
+        <div style="font-size:14.5px; font-weight:800; margin-bottom:4px;">${escapeHtml(task.title)}</div>
+        <div style="font-size:12.5px; color:#cbd5e1;">${formatHourLabel(task.dueTime)} • ${formatDateVN(task.dueDate)}${task.assignee ? " • " + escapeHtml(task.assignee) : ""}</div>
+        <div class="alarm-actions">
+          ${task.id !== "demo" ? `<button class="btn btn-sm btn-success" onclick="completeFromAlarm('${escapeHtml(task.id)}','${cardId}')">✅ Đã xong</button>` : ""}
+          <button class="btn btn-sm btn-warn" onclick="snoozeAlarmCard('${escapeHtml(task.id)}','${cardId}',10)">⏰ Hoãn 10p</button>
+          <button class="btn btn-sm" style="background:#334155;color:#fff;border-color:#475569;" onclick="document.getElementById('${cardId}').remove()">Đóng</button>
+        </div>
+      `;
+      stack.appendChild(card);
+      if ("Notification" in window && Notification.permission === "granted") {
+        try { new Notification(`${isOverdue ? "⚠️" : "⏰"} ${label}: ${task.title}`, { body: `${formatHourLabel(task.dueTime)} • ${formatDateVN(task.dueDate)}` }); } catch (e) {}
+      }
+    }
+
+    function snoozeAlarmCard(taskId, cardId, mins) {
+      const el = document.getElementById(cardId);
+      if (el) el.remove();
+      const sn = readJsonLS(SNOOZE_KEY, {});
+      sn[taskId] = Date.now() + mins * 60000;
+      writeJsonLS(SNOOZE_KEY, sn);
+      showToast(`⏰ Đã hoãn nhắc lại sau ${mins} phút (vẫn giữ kể cả khi tải lại trang)!`);
+    }
+
+    function completeFromAlarm(taskId, cardId) {
+      const el = document.getElementById(cardId);
+      if (el) el.remove();
+      const t = tasks.find(x => x.id === taskId);
+      if (t && !t.done) toggleTaskDone(taskId);
+      showToast("✅ Đã đánh dấu hoàn thành!");
+    }
+
+    function checkDueReminders() {
+      const nowMs = Date.now(), todayStr = getLocalDateStr();
+
+      // 1. Kiểm tra các nhắc đã Hoãn (Snooze) bền bỉ trong localStorage
+      const snoozes = readJsonLS(SNOOZE_KEY, {});
+      let snChanged = false;
+      Object.keys(snoozes).forEach(tid => {
+        if (nowMs >= snoozes[tid]) {
+          delete snoozes[tid];
+          snChanged = true;
+          const target = tasks.find(x => x.id === tid) || (tid === "demo" ? { id: "demo", title: "Nhắc lại công việc thử nghiệm", dueDate: todayStr, dueTime: "17:00" } : null);
+          if (target && !target.done) showAlarmCard(target, "Nhắc lại sau khi hoãn (Snooze)", false);
+        }
+      });
+      if (snChanged) writeJsonLS(SNOOZE_KEY, snoozes);
+
+      // 2. Kiểm tra nhắc trước hạn & quá hạn (lưu localStorage để không reo lặp khi F5)
+      const fired = readJsonLS(FIRED_REM_KEY, {});
+      const ovLog = readJsonLS(OVERDUE_LOG_KEY, {});
+      let firedChanged = false, ovChanged = false;
+
+      // Dọn bớt log cũ quá 7 ngày
+      Object.keys(fired).forEach(k => { if (nowMs - fired[k] > 7 * 86400000) { delete fired[k]; firedChanged = true; } });
+
+      tasks.forEach(t => {
+        if (t.done) return;
+        const meta = getTaskStatusMeta(t);
+        if (isNaN(meta.dueDt.getTime())) return;
+        const remMs = meta.dueDt.getTime() - (t.remindMinutes || 60) * 60000;
+        const preKey = `${t.id}_${t.dueDate}_${t.dueTime}_${t.remindMinutes}`;
+        if (!fired[preKey] && nowMs >= remMs && nowMs <= remMs + 120000) {
+          fired[preKey] = nowMs; firedChanged = true;
+          showAlarmCard(t, `Nhắc trước ${remindLabel(t.remindMinutes)}`, false);
+        }
+        if (meta.isOverdue) {
+          const ovKey = `${t.id}_${todayStr}`;
+          if (!ovLog[ovKey]) {
+            ovLog[ovKey] = true; ovChanged = true;
+            showAlarmCard(t, meta.overdueText, true);
+          }
+        }
+      });
+      if (firedChanged) writeJsonLS(FIRED_REM_KEY, fired);
+      if (ovChanged) writeJsonLS(OVERDUE_LOG_KEY, ovLog);
+    }
+
+    function triggerTestReminder() {
+      const sample = tasks.find(t => !t.done) || { id: "demo", title: "Kiểm tra chuông & nút Hoãn 10p", dueDate: getLocalDateStr(), dueTime: "17:00" };
+      showAlarmCard(sample, "Thông báo nhắc việc thử nghiệm", false);
+    }
+
+    // =========================================================================
+    // KẾT NỐI GOOGLE SHEETS • KHÓA PIN • ĐỒNG BỘ 2 CHIỀU TOÀN DIỆN • HẠN MỨC MAIL
+    // =========================================================================
+    function getGasUrl() { return (localStorage.getItem(GAS_URL_KEY) || DEFAULT_GAS_URL || "").trim(); }
+    function getGasPin() { return (localStorage.getItem(GAS_PIN_KEY) || "").trim(); }
+
+    function updateQuotaDisplay(q) {
+      if (typeof q === "number" && q >= 0) lastRemainingQuota = q;
+      const el = document.getElementById("quotaBadge");
+      if (el) el.textContent = (lastRemainingQuota !== null) ? `📧 Còn ${lastRemainingQuota} lượt Gmail hôm nay` : "";
+    }
+
+    function openCloudModal() {
+      document.getElementById("gasUrlInput").value = getGasUrl();
+      document.getElementById("gasPinInput").value = getGasPin();
+      const sUrl = localStorage.getItem(SHEET_URL_KEY) || "";
+      const btnOpen = document.getElementById("btnOpenSheet");
+      if (btnOpen) {
+        if (sUrl) { btnOpen.href = sUrl; btnOpen.style.display = "inline-flex"; }
+        else btnOpen.style.display = "none";
+      }
+      updateQuotaDisplay(lastRemainingQuota);
+      document.getElementById("cloudModal").classList.add("open");
+    }
+    function closeCloudModal() { document.getElementById("cloudModal").classList.remove("open"); }
+
+    function openPinModal() {
+      document.getElementById("pinUnlockInput").value = "";
+      document.getElementById("pinModal").classList.add("open");
+      setTimeout(() => document.getElementById("pinUnlockInput").focus(), 40);
+    }
+    function closePinModal() { document.getElementById("pinModal").classList.remove("open"); }
+
+    function submitPinUnlock(e) {
+      e.preventDefault();
+      const pin = document.getElementById("pinUnlockInput").value.trim();
+      if (!pin) return;
+      localStorage.setItem(GAS_PIN_KEY, pin);
+      closePinModal();
+      syncTwoWayWithCloud(true);
+    }
+
+    function handleUnauthorizedIfNeeded(res) {
+      if (res && res.status === "unauthorized") {
+        showToast("🔐 " + (res.message || "Cần nhập đúng mã PIN bảo mật!"), true);
+        openPinModal();
+        return true;
+      }
+      return false;
+    }
+
+    function saveCloudConfig() {
+      const url = document.getElementById("gasUrlInput").value.trim();
+      const pin = document.getElementById("gasPinInput").value.trim();
+      if (url && !/^https:\/\/script\.google\.com\/macros\/s\/.+\/exec/i.test(url)) {
+        showToast("URL chưa đúng định dạng Google Apps Script (.../exec)!", true);
+        return;
+      }
+      localStorage.setItem(GAS_URL_KEY, url);
+      localStorage.setItem(GAS_PIN_KEY, pin);
+      renderTasks();
+      showToast(url ? "✅ Đã lưu cấu hình Cloud!" : "Đã ngắt kết nối Cloud.");
+      if (url) syncTwoWayWithCloud(true);
+    }
+
+    function jsonpGet(url) {
+      return new Promise((resolve, reject) => {
+        const cb = "__nhacLichV8_" + Date.now() + "_" + Math.floor(Math.random() * 9999);
+        const s = document.createElement("script");
+        const timer = setTimeout(() => { cleanup(); reject(new Error("Timeout")); }, 12000);
+        function cleanup() { clearTimeout(timer); try { delete window[cb]; } catch (e) {} if (s.parentNode) s.parentNode.removeChild(s); }
+        window[cb] = d => { cleanup(); resolve(d); };
+        s.onerror = () => { cleanup(); reject(new Error("JSONP error")); };
+        s.src = url + (url.includes("?") ? "&" : "?") + "callback=" + cb;
+        document.head.appendChild(s);
+      });
+    }
+
+    async function postToGas(payload) {
+      const url = getGasUrl();
+      if (!url) return null;
+      const bodyObj = Object.assign({}, payload, { pin: getGasPin() });
+      try {
+        const r = await fetch(url, {
+          method: "POST",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify(bodyObj)
+        });
+        return await r.json();
+      } catch (corsErr) {
+        await fetch(url, {
+          method: "POST", mode: "no-cors",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify(bodyObj)
+        });
+        return { status: "opaque" };
+      }
+    }
+
+    // Đồng bộ 2 chiều thực sự: đẩy cả việc không có email & Excel lên Sheets + tải thay đổi về
+    async function syncTwoWayWithCloud(notifyUser) {
+      const url = getGasUrl();
+      if (!url) { if (notifyUser) showToast("Hãy gắn Google Apps Script URL trong mục ⚙️ Kết nối trước!", true); return; }
+      if (!navigator.onLine) { if (notifyUser) showToast("🟠 Đang ngoại tuyến – Dữ liệu sẽ tự đồng bộ khi có mạng!", true); return; }
+
+      const btn = document.getElementById("btnPullCloud");
+      if (btn) { btn.disabled = true; btn.textContent = "⏳ Đang đồng bộ..."; }
+
+      try {
+        const deletedIds = readJsonLS(DELETED_QUEUE_KEY, []);
+        let data = await postToGas({ action: "sync_two_way", tasks, deletedIds });
+
+        // Fallback đọc JSONP nếu bị chặn đọc phản hồi POST
+        if (!data || data.status === "opaque") {
+          const qs = "action=list&pin=" + encodeURIComponent(getGasPin()) + "&t=" + Date.now();
+          const targetUrl = url + (url.includes("?") ? "&" : "?") + qs;
+          try { const r = await fetch(targetUrl); data = await r.json(); }
+          catch (e) { data = await jsonpGet(targetUrl); }
+        }
+
+        if (handleUnauthorizedIfNeeded(data)) return;
+
+        if (data && data.status === "ok" && Array.isArray(data.tasks)) {
+          writeJsonLS(DELETED_QUEUE_KEY, []);
+          updateQuotaDisplay(data.remainingQuota);
+          if (data.sheetUrl) {
+            localStorage.setItem(SHEET_URL_KEY, data.sheetUrl);
+            const btnOpen = document.getElementById("btnOpenSheet");
+            if (btnOpen) { btnOpen.href = data.sheetUrl; btnOpen.style.display = "inline-flex"; }
+          }
+
+          const prevMap = new Map(tasks.map(t => [t.id, t]));
+          let added = 0, newlyDone = 0;
+          const nextList = [];
+
+          data.tasks.forEach(rt => {
+            if (!rt || !rt.id || rt.deleted) return;
+            const prev = prevMap.get(rt.id);
+            if (!prev) added++;
+            else if (rt.done && !prev.done) newlyDone++;
+            nextList.push(rt);
+          });
+
+          tasks = nextList;
+          lastSyncText = data.serverTime || getNowTimeDateVN();
+          saveTasks();
+          renderTasks();
+
+          if (newlyDone > 0) showToast(`🎉 Có ${newlyDone} công việc mới được xác nhận Hoàn thành!`);
+          else if (data.pushedCount > 0 && added > 0) showToast(`🔄 Đã đẩy ${data.pushedCount} việc lên & tải ${added} việc mới từ Sheets!`);
+          else if (data.pushedCount > 0) showToast(`☁️ Đã đẩy ${data.pushedCount} việc lên Google Sheets!`);
+          else if (added > 0) showToast(`🔄 Đã tải thêm ${added} công việc từ Google Sheets!`);
+          else if (notifyUser) showToast("✅ Dữ liệu đã đồng bộ 2 chiều mới nhất!");
+        } else if (notifyUser) {
+          showToast("Không đọc được dữ liệu từ Google Sheets.", true);
+        }
+      } catch (err) {
+        if (notifyUser) showToast("❌ Không thể kết nối Web App. Kiểm tra URL, PIN & quyền 'Anyone'!", true);
+      } finally {
+        if (btn) { btn.disabled = false; btn.textContent = "🔄 Đồng bộ"; }
+      }
+    }
+
+    async function syncNewTasksToCloud() {
+      const url = getGasUrl();
+      if (!url) { openCloudModal(); showToast("Hãy dán Google Apps Script Web App URL trước nhé!", true); return; }
+      if (!navigator.onLine) { showToast("🟠 Đang ngoại tuyến, không thể gửi Email lúc này!", true); return; }
+
+      const unsynced = tasks.filter(t => !t.done && !t.synced && parseEmailList(t.emails).length > 0);
+      if (unsynced.length === 0) { showToast("Không có công việc mới (chưa gửi & có email) nào!"); return; }
+
+      const totalRecipients = unsynced.reduce((sum, t) => sum + parseEmailList(t.emails).length, 0);
+      if (lastRemainingQuota !== null && totalRecipients > lastRemainingQuota) {
+        if (!confirm(`Tổng số lượt email cần gửi (${totalRecipients}) vượt hạn mức còn lại hôm nay (${lastRemainingQuota}). Hệ thống sẽ gửi tối đa phần còn lại và giữ lại các việc sau. Tiếp tục?`)) return;
+      }
+
+      const b1 = document.getElementById("btnTopSend"), b2 = document.getElementById("btnSyncCloudModal");
+      if (b1) { b1.disabled = true; b1.textContent = "⏳ Đang gửi..."; }
+      if (b2) { b2.disabled = true; b2.textContent = "⏳ Đang gửi..."; }
+
+      try {
+        const res = await postToGas({ action: "sync_tasks", tasks: unsynced });
+        if (handleUnauthorizedIfNeeded(res)) return;
+        if (res && res.status === "ok") {
+          updateQuotaDisplay(res.remainingQuota);
+          const ids = new Set(res.syncedIds || []);
+          tasks.forEach(t => { if (ids.has(t.id)) t.synced = true; });
+          saveTasks(); renderTasks();
+          if (res.quotaStopped) showToast(`⚠️ Đã gửi ${res.syncedCount} việc rồi tạm dừng vì hết hạn mức Gmail hôm nay!`, true);
+          else showToast(`🚀 Đã gửi Email & tạo lịch Calendar (có chuông) cho ${res.syncedCount || ids.size} việc!`);
+        } else if (res && res.status === "opaque") {
+          showToast(`📨 Đã gửi yêu cầu đồng bộ ${unsynced.length} việc. Đang xác nhận lại...`);
+          setTimeout(() => syncTwoWayWithCloud(false), 2200);
+        } else {
+          throw new Error((res && res.message) || "Lỗi gửi Mail/Calendar");
+        }
+      } catch (err) {
+        showToast("❌ Gửi thất bại: " + (err.message || "Kiểm tra lại kết nối"), true);
+      } finally {
+        if (b1) b1.disabled = false;
+        if (b2) { b2.disabled = false; b2.textContent = "🚀 Gửi Mail/Cal (việc chưa gửi)"; }
+        renderTasks();
+      }
+    }
+
+    async function sendOverdueRemindersNow() {
+      const url = getGasUrl();
+      if (!url) { showToast("Hãy dán Google Apps Script Web App URL trước!", true); return; }
+      const overdue = tasks.filter(t => getTaskStatusMeta(t).isOverdue && parseEmailList(t.emails).length > 0);
+      if (overdue.length === 0) { showToast("Không có việc quá hạn nào có email."); return; }
+
+      const btn = document.getElementById("btnSendOverdue");
+      btn.disabled = true; btn.textContent = "⏳ Đang gửi...";
+      try {
+        const res = await postToGas({ action: "send_overdue_now", tasks: overdue });
+        if (handleUnauthorizedIfNeeded(res)) return;
+        if (res && res.status === "ok") { updateQuotaDisplay(res.remainingQuota); showToast("⚠️ " + res.message); }
+        else if (res && res.status === "opaque") showToast(`⚠️ Đã gửi yêu cầu nhắc quá hạn cho ${overdue.length} việc!`);
+        else throw new Error("Lỗi gửi nhắc quá hạn");
+      } catch (e) { showToast("❌ Không thể gửi nhắc quá hạn.", true); }
+      finally { btn.disabled = false; btn.textContent = "⚠️ Nhắc quá hạn ngay"; }
+    }
+
+    function copyAppsScriptCode() {
+      const txt = document.getElementById("appsScriptCode").textContent;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(() => showToast("📋 Đã copy mã Google Apps Script v8!"));
+      } else {
+        const ta = document.createElement("textarea");
+        ta.value = txt; document.body.appendChild(ta); ta.select();
+        try { document.execCommand("copy"); showToast("📋 Đã copy mã Google Apps Script v8!"); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+    }
+
+    function updateNetUI() {
+      const dot = document.getElementById("netDot");
+      if (dot) {
+        dot.classList.toggle("offline", !navigator.onLine);
+        dot.title = navigator.onLine ? "Trực tuyến" : "Ngoại tuyến (Offline)";
+      }
+      renderTasks();
+    }
+    window.addEventListener("online", () => {
+      updateNetUI();
+      showToast("🟢 Đã có mạng trở lại! Đang đồng bộ 2 chiều...");
+      if (getGasUrl()) syncTwoWayWithCloud(false);
+    });
+    window.addEventListener("offline", () => {
+      updateNetUI();
+      showToast("🟠 Mất mạng – App vẫn chạy ngoại tuyến và lưu trên máy!", true);
+    });
+
+    function showToast(msg, isErr) {
+      const stack = document.getElementById("toastStack");
+      const el = document.createElement("div");
+      el.className = "toast" + (isErr ? " err" : "");
+      el.textContent = msg;
+      stack.appendChild(el);
+      setTimeout(() => { el.style.transition = "opacity 0.25s"; el.style.opacity = "0"; setTimeout(() => el.remove(), 260); }, 3500);
+    }
+
+    (function init() {
+      // Gắn 1 bản logo duy nhất cho cả Header & Apple Touch Icon
+      const logoImg = document.getElementById("brandLogoImg");
+      if (logoImg) logoImg.src = LOGO_DATA_URI;
+      const touchIco = document.getElementById("appleTouchIcon");
+      if (touchIco) touchIco.href = LOGO_DATA_URI;
+
+      if (LOCK_CLOUD_CONFIG) {
+        const cb = document.getElementById("btnCloudStatus");
+        if (cb) cb.style.display = "none";
+      }
+
+      // Đăng ký Service Worker cho chế độ mở Offline trên GitHub Pages
+      if ("serviceWorker" in navigator && /^https?:$/i.test(window.location.protocol)) {
+        navigator.serviceWorker.register("./sw.js").catch(() => {});
+      }
+
+      loadTasks();
+      updateNotifyBtnUI();
+      updateNetUI();
+      checkDueReminders();
+      setInterval(checkDueReminders, 15000);
+      if (getGasUrl() && navigator.onLine) syncTwoWayWithCloud(false);
+    })();
+  </script>
+</body>
+</html>
